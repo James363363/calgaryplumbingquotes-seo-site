@@ -461,6 +461,30 @@ authoritative source, four unsourced claims fixed. See PUBLISHED. Details:
   "Depends" cell for tank replacement. Worth adding to `/water-heater-permit-calgary/`.
 - **No dead links found.** All four pre-existing URLs resolve and still say what the page claims.
 
+> #### 📝 Deployment: the "is any of this even live" question is now partly answered
+>
+> Every Saturday entry since 2026-08-29 has flagged that there is no CI or deploy workflow and
+> that refreshes "may exist only in the repo". **Still true that the workflow is missing:** a
+> fresh clone of `main` this run has no `.github/` directory at all (104 tracked files, none
+> under it), and `README.md` lines 29–30 still claim that pushing to `main` runs CI and deploys
+> `dist/` to Pages via `.github/workflows/deploy.yml`. **That file does not exist.** The README
+> is wrong and should be corrected.
+>
+> **But the live site is not stale.** `https://calgaryplumbingquotes.ca/plumber-cost-calgary/`
+> was read this run (a cached 2026-11-29 copy) and it carried **"Last reviewed August 16,
+> 2026"** — exactly the date `review-log.json` held for that slug before today, a value that
+> only comes from `build.py` reading this repo. It also served the business voice and the
+> `(825) 906-1818` CTA, matching this repo rather than the 2026-08-29 repositioning.
+>
+> **So repo content does reach production**, by some route that is not the documented one —
+> most likely the Cloudflare Pages setup the repositioning document mentions, building from
+> this repo. **What is still unconfirmed is the lag and the trigger.** Because the only copy
+> reachable from here was cached, this run could not watch today's commits go live.
+> **For the next run: fetch the live page and compare its rendered "Last reviewed" date against
+> `review-log.json`.** If it reads 5 December 2026, deployment from `main` is confirmed working
+> and this fourteen-run worry can be closed. If it still reads August, the route is manual and
+> James has to push the built `dist/` himself.
+
 > #### 🔑 FETCHER: `PROVENANCE_REQUIRED` is **not** a dead end — this unblocks the Saturday lane
 >
 > The 2026-10-12 and 2026-11-23 runs recorded this gate as fatal, and 2026-11-30 found it
