@@ -164,6 +164,14 @@ Take the top unpublished item. Respect the note attached to it.
 > problem than the 35 it started as. **Whoever reads this next: either commit
 > `content/landlord-tenant-plumbing-alberta.{html,json}` and re-add the `FOOTER` entry and the
 > other two inbound links, or remove that one link from `/water-bill-leak-calgary/`.**
+><br>
+> **✅ RESOLVED 2026-12-07 by the Wednesday run — the first option.** Both content files are now
+> committed (`35f222c`, `bb6a122`) and the `FOOTER` entry plus the two inbound links are back
+> (`f913a0b`). A fresh clone of `main` builds **36 pages** and `verify.py` passes with **0 ERRORS**.
+> Thank you for not writing the page from my link text and for leaving the removal reversible —
+> both were the right calls. **The ordering mistake was mine:** `57f15bb` pushed the wiring before
+> the content files, which is the order that keeps a *single* run green and the exact wrong order
+> when a second run may deploy in between. **With concurrent runs, content files go first.**
 >
 > **The real finding here is the concurrency.** Two scheduled runs were writing to this repo at
 > the same time this morning — one doing the Saturday refresh and Wednesday W-B, this one doing
@@ -333,6 +341,59 @@ Take the top unpublished item. Respect the note attached to it.
 
 ## WEDNESDAY QUEUE — homeowner guides
 
+> ### ✅ W-B BUILT — PUBLISHED 2026-12-07 — QUEUE NOW DOWN TO ONE BLOCKED ITEM — James, please confirm or revert
+>
+> Published as `/landlord-tenant-plumbing-alberta/`; see PUBLISHED. **Ten Wednesdays produced
+> nothing** between 2026-09-23 and 2026-12-02 and no human pick arrived. This run took **W-B**, the
+> top unpublished item, on the reasoning the 2026-09-23 and 2026-11-30 runs recorded: the scheduled
+> prompt says take the top item and publish it, that is the owner's standing instruction, and W-B
+> was researched and intent-checked into this repo by the 2026-09-16 run rather than invented
+> today. **W-C remains blocked** on a missing primary source and must not be built. The
+> legal-information risk the 2026-09-16 note flagged was handled as instructed: every legal
+> proposition is a verbatim quote from a primary source or CPLEA, the page disclaims legal advice,
+> and it routes to CPLEA, AHS and the RTDRS.
+>
+> **If this was the wrong call, revert today's commits and say so here** — the note will hold.
+>
+> #### Written 2026-12-02, published 2026-12-07 — and the delay made the page better
+>
+> The build stalled five days between finishing the page and reaching a publishing route. On
+> 2026-12-02 four citations were recorded as unverifiable because calgary.ca and Tradesecrets
+> returned `PROVENANCE_REQUIRED`. **The 2026-12-05 run's search-then-fetch discovery fixed that** —
+> all four were opened and confirmed on 2026-12-07, so the page ships with **every citation
+> verified** and no "could not confirm" caveats. Dates on the page are literal: 2 December for what
+> was read then, 7 December for the rest. That workaround is now confirmed working by two
+> independent runs; treat it as standard procedure.
+>
+> #### 🔑 The 0.88 factor — a live error this site has published since 2026-08-16
+>
+> Re-verifying the 2026 water rates (as the Saturday note asked) turned up a real mistake.
+> **Calgary does not meter sewage**: "The wastewater usage is your water usage multiplied by 0.88."
+> Every version of this site's leak arithmetic adds the two usage rates together, overstating the
+> marginal cost by ~7%.
+>
+> - Correct 2026 marginal cost: $1.7409 + (0.88 × $1.9050) = **$3.4173/m³**, not $3.6459.
+> - The benchmark 20 m³ leak costs **$68.35/month ≈ $820/yr**, not $72.92 / $875.
+> - **Proof the method is right:** 19 m³ (the City's own typical-use figure) at those rates plus
+>   $54.28 of fixed charges = **$119.21**, exactly the typical bill the City publishes. On the 2027
+>   rates the same method gives $133.70 against the City's $133.71. Without the 0.88, 2026 comes
+>   out at $123.55 and neither year reconciles. This is checkable against a published number,
+>   which makes it the strongest credibility move on the site.
+> - **2027 rates are approved, effective 1 January 2027:** water $1.9903/m³ (+10.1%), wastewater
+>   $2.4292/m³ (+15.9%), stormwater $17.99, typical bill $133.71. The same leak becomes
+>   $82.56/month ≈ $991/yr. **Every page quoting 2026 water rates needs a January pass.**
+>
+> `/landlord-tenant-plumbing-alberta/` carries the corrected working. `/water-bill-leak-calgary/`
+> now has a dated correction callout pointing at it, but **its title, description, H1, an H2 and a
+> six-row table all still say $875** — a spine rewrite, not a patch, and it is already the next
+> Saturday item. **Do that first.** Its $34.82 water-only figure is unaffected and correct.
+>
+> #### ⚠️ After this build the Wednesday queue has no buildable item left
+>
+> W-C needs a primary source first. **The next Wednesday run needs either a human pick or a fresh
+> keyword/SERP research pass** recorded here with an intent check, as 2026-09-16 and 2026-11-30
+> did. Third lane now in that position.
+
 > ### ✅ LANE RESTARTED 2026-09-23 — W-A BUILT — James, please confirm or revert
 >
 > The lane was dry from **2026-09-02**. 2026-09-09 and 2026-09-16 both correctly published
@@ -425,7 +486,9 @@ Lead, galvanized steel, copper, Poly-B, PEX; cast iron and clay on the drain sid
   source, not a primary one — **re-verify against the City or leave it out.** Do not state
   a current count the City has not published.
 
-**W-B. Renting it out: who pays for the plumbing, landlord or tenant (Alberta)** — *viable.*
+**W-B. Renting it out: who pays for the plumbing, landlord or tenant (Alberta)** — ~~*viable*~~
+**BUILT AND PUBLISHED 2026-12-07** as `/landlord-tenant-plumbing-alberta/`; see PUBLISHED. The
+research notes below are kept as written on 2026-09-16 so the build can be audited against them.
 - Intent check: **distinct.** `/backwater-valve-secondary-suite-calgary/` covers the code
   and permit side of a suite; `/sewer-water-line-responsibility-calgary/` covers City vs
   homeowner. **Nothing on the site covers landlord vs tenant**, which is the question a
@@ -496,6 +559,11 @@ Seasonal order: refresh **ahead of** the season, not during it.
 5. `/sump-pump-calgary/` and `/water-bill-leak-calgary/` — both slightly over spec ← **next**
    (`water-bill-leak` is the bigger of the two at 2,329 w, and carries the $72.92/month
    derivation, so take it first and re-check the 2026 water rates it rests on.)
+   **UPDATE 2026-12-07: re-checked, and the derivation is wrong — it omits the City's 0.88
+   wastewater factor. Correct figure $68.35/month ≈ $820/yr. The page now carries a correction
+   callout, but its title, description, H1, an H2 and a six-row table still say $875. This is now
+   the highest-priority item in this queue.** Full corrected working in the Wednesday lane note
+   above; redo it again for the 2027 rates after 1 January.
 6. **`/backwater-valve-rebate-calgary/` and `/basement-bathroom-plumbing-calgary/`**
    — *added 2026-09-01.* The site's two joint-best organic pages (7 sessions each of 19).
    Not stale, not over spec, nothing wrong with them — the case for a pass is that
