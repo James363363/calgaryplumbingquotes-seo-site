@@ -153,6 +153,24 @@ Take the top unpublished item. Respect the note attached to it.
 > they are sitting in that other session's output, add them and re-apply 57f15bb. This run did
 > not write that page itself: it had none of the research or sources behind it, and `BRIEF.md`
 > does not allow a page assembled from another run's link text.
+>
+> **Then the other run turned out to be alive.** At 09:48 it pushed
+> *"/water-bill-leak-calgary/: correct the leak arithmetic - the 0.88 wastewater factor"*, which
+> **re-introduced one of the four links** — presumably rewritten from its own working copy, which
+> still had it. So `main` now fails `verify.py` with **1 ERROR**: a broken link to
+> `/landlord-tenant-plumbing-alberta/` on `/water-bill-leak-calgary/`. **This run deliberately
+> did not remove it a second time.** Editing a file another live run is actively rewriting is how
+> two agents start overwriting each other, and one dead link on one page is a much smaller
+> problem than the 35 it started as. **Whoever reads this next: either commit
+> `content/landlord-tenant-plumbing-alberta.{html,json}` and re-add the `FOOTER` entry and the
+> other two inbound links, or remove that one link from `/water-bill-leak-calgary/`.**
+>
+> **The real finding here is the concurrency.** Two scheduled runs were writing to this repo at
+> the same time this morning — one doing the Saturday refresh and Wednesday W-B, this one doing
+> Monday — neither aware of the other, and the half-finished publish is what that looks like
+> from the inside. Nothing in this repo coordinates them. **That is worth a human decision about
+> how the lanes are scheduled**, and it is a second argument for the CI check the standing rules
+> already ask for.
 
 > **⬆ SUPERSEDED 2026-12-07** by the research pass above. Kept as the record of the queue state
 > it predicted.
