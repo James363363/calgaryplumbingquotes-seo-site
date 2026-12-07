@@ -381,8 +381,10 @@ Seasonal order: refresh **ahead of** the season, not during it.
 1. ~~`/frozen-pipes-calgary/`~~ — **done 2026-09-05**, see below
 2. ~~`/frozen-sewer-line-calgary/`~~ — **done 2026-09-12**, see below
 3. ~~`/no-hot-water-calgary/`~~ — **done 2026-09-19**, see below
-4. `/plumber-cost-calgary/` — trim 2,684 → under 2,000 (over spec) ← **next**
-5. `/sump-pump-calgary/` and `/water-bill-leak-calgary/` — both slightly over spec
+4. ~~`/plumber-cost-calgary/`~~ — **done 2026-12-05**, trimmed 2,662 → 1,998 w. See below.
+5. `/sump-pump-calgary/` and `/water-bill-leak-calgary/` — both slightly over spec ← **next**
+   (`water-bill-leak` is the bigger of the two at 2,329 w, and carries the $72.92/month
+   derivation, so take it first and re-check the 2026 water rates it rests on.)
 6. **`/backwater-valve-rebate-calgary/` and `/basement-bathroom-plumbing-calgary/`**
    — *added 2026-09-01.* The site's two joint-best organic pages (7 sessions each of 19).
    Not stale, not over spec, nothing wrong with them — the case for a pass is that
@@ -425,6 +427,11 @@ our`, `in our experience`, `nine times out of ten`, `most of the calls` — befo
 else. A cited fact that drifts is a maintenance problem; an invented statistic is a credibility
 problem, and this site's entire pitch is accuracy.
 
+**⬆ RESOLVED 2026-12-05 — the source was re-verified and the figures are unchanged.** The
+block below is kept as the record of how it was blocked for three months. The fix was a
+`WebSearch` that returned the URL before fetching it; see the fetcher note above. **No future
+run needs to re-open this question.**
+
 **Could not re-verify 2026-09-19:** `mrmikesplumbing.ca/what-do-plumbers-charge-per-hour-in-calgary/`
 — the URL is live (it still ranks and resolves) but the fetcher was blocked four times by a
 `robots.txt` connect timeout on that host. **The link is not dead and the figures were left in
@@ -466,7 +473,14 @@ refresh. `/sewer-water-line-responsibility-calgary/`, `/water-bill-leak-calgary/
 `/leak-detection-calgary/` are the likely holders. Same reorg pattern applies to
 `water-service-line-leaks-calgary.html`, now under `/water/water-utility/`.
 
-**Hard date — 1 January:** City of Calgary permit fees increase annually. The $116.50
+**Hard date — 1 January, and a correction to this note (2026-12-05).** "Fees increase annually
+on January 1" is **not stated on either City source** — it is `BRIEF.md`'s assertion and it was
+being repeated on the pages as fact. What the documents support is that the schedule is issued
+per calendar year; the current one is titled *2026 Building & Trade Permit Fee Schedule
+R2026-02*. So the 2027 schedule should be **re-verified in January, not assumed to be higher**,
+and the unsourced phrasing should be replaced as pages come up (done on
+`/plumber-cost-calgary/`; still live on at least four others). Confirmed unchanged at $116.50
+on 2026-12-05. Original note follows. — City of Calgary permit fees increase annually. The $116.50
 homeowner figure and the $9.79-per-$1,000 contractor formula appear on at least five
 pages now. A stale fee on a site whose whole pitch is accuracy is the worst possible
 error. Diarise it. *(Spot-checked 2026-08-29 against calgary.ca trades-permits: still
