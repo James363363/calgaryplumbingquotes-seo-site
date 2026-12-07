@@ -106,6 +106,7 @@ FOOTER = [
     ("Costs, permits &amp; company", [
         ("/plumber-cost-calgary/", "What a plumber costs"),
         ("/homeowner-plumbing-permits-alberta/", "DIY plumbing &amp; the law"),
+        ("/landlord-tenant-plumbing-alberta/", "Landlord or tenant: who pays"),
         ("/gas-line-permit-calgary/", "Gas line permits"),
         ("/basement-bathroom-plumbing-calgary/", "Basement bathroom plumbing"),
         ("/about/", "About us"),
