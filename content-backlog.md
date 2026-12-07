@@ -132,8 +132,11 @@ Take the top unpublished item. Respect the note attached to it.
 > *"Wire /landlord-tenant-plumbing-alberta/: FOOTER entry + 3 inbound links"*, added the `FOOTER`
 > entry and three inbound links — but **`content/landlord-tenant-plumbing-alberta.html` and
 > `.json` were never committed**, and no PUBLISHED row or `BRIEF.md` entry exists for it. So
-> `verify.py` on `main` fails with **35 ERRORS** (every page carries the broken footer link), and
-> the Pages deploy is blocked for the whole site. **This run did not touch those commits** — it is
+> `verify.py` on `main` failed with **35 ERRORS** (every page carries the broken footer link).
+> Whether that blocked the deploy is not knowable from here — per the 2026-08-24 correction this
+> site is built by Cloudflare Pages running `build.py`, so the likelier effect was worse than a
+> blocked deploy: **a dead footer link shipping to visitors on all 35 live pages.**
+> **This run did not touch those commits** — it is
 > another run's half-finished publish, and the fix is a human choice: commit the two missing
 > content files, or revert 57f15bb. Same failure mode as 2026-08-31, 09-02 and 09-07, and the
 > standing rule's call for a CI enforcement mechanism now has a fourth data point.
