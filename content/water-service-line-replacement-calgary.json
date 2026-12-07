@@ -1,0 +1,38 @@
+{
+  "path": "/water-service-line-replacement-calgary/",
+  "priority": "0.8",
+  "crumb": "Water service line replacement",
+  "title": "Water Service Line Replacement Calgary: What's Involved",
+  "og_title": "Water service line replacement in Calgary &mdash; the 15-day clock, 8.5 feet of frost cover, and what the City actually requires",
+  "description": "The 15-day repair clock, the 8.5-foot frost depth, the permit that is required, and why no honest Calgary price exists. Sourced to the City.",
+  "h1": "Replacing the water line into your Calgary home: the clock, the depth and the permit",
+  "image": "hero-sewer-line.jpg",
+  "image_alt": "An open trench across a Calgary front yard exposing the buried water service line running toward the house",
+  "sidebar_links": [["/leak-detection-calgary/", "Find the leak first"], ["/sewer-water-line-responsibility-calgary/", "Whose pipe is it?"], ["/home-pipe-materials-calgary/", "What your pipes are made of"], ["/sewer-line-repair-calgary/", "If the dig crosses the property line"], ["/plumber-cost-calgary/", "What Calgary plumbers charge"]],
+  "faqs": [
+    {
+      "q": "The City told me I have a leak in my water line and mentioned 15 days. Is that a real deadline?",
+      "a": "<p>It's real, and it's in writing. The City's page on water service line leaks says plainly that repairs are required within 15 days or a remedial order may be issued, and the obligation it rests on is in the Water Utility Bylaw &mdash; the owner has to keep the water service connection in a state of good repair. So the clock isn't a scare tactic from whoever quoted you.</p><p>What it doesn't mean is that you have 15 days to get a hole dug in February. Phone 311, say you've been told about a leak, and ask what the City expects of you and by when. Getting the conversation on the record is worth more than racing a date you heard second-hand, and the City's own words are that you're responsible for arranging a contractor and paying for the work &mdash; not for doing it inside an arbitrary window nobody has confirmed with you.</p>"
+    },
+    {
+      "q": "Can they just repair the leak instead of replacing the whole pipe? It would be cheaper.",
+      "a": "<p>Sometimes, and the City names that option itself: a spot repair using a hydrovac to dig down at the leak location only. On a short run with one failure point in accessible ground, that's a legitimate answer and it's the cheapest of the three.</p><p>Where it stops being the right answer is an old line that's leaking because of what it's made of rather than bad luck. If the pipe is at the end of its life, a spot repair buys you the same hole again in a couple of years, and you'll have paid to break and re-lay the same bit of driveway twice. Ask whoever is quoting you to say which of the two situations yours is, and why. If they can't tell you, nobody has looked properly yet.</p>"
+    },
+    {
+      "q": "Why does this cost so much more than I expected for what sounds like one pipe?",
+      "a": "<p>Depth, mostly, and it's a Calgary number rather than a general one. The City's own servicing specification requires 8.5 feet of earth cover over a water service for frost protection &mdash; against 4.5 feet for the sanitary sewer. The water line into your house is buried close to twice as deep as the drain leaving it, and nearly everything about the job follows from that: the size of the excavation, the shoring, how much of your yard or driveway comes up, and how long a crew is in the hole.</p><p>That's also why the trenchless service pull exists. Pulling a new line through from the house to the service valve avoids opening the full length of a trench that deep, which is the single biggest reason it can come out cheaper than it sounds even though the equipment is pricier.</p>"
+    },
+    {
+      "q": "Do I need a permit, or does it ride along under \"repairs\"?",
+      "a": "<p>A replacement needs one. The City's homeowner permit page lists a plumbing permit as required when a plumbing system is constructed, extended or altered, and it says in so many words that this includes replacing water and sewer lines in or around the home. A permit is not required to repair a leak &mdash; so a spot repair and a full replacement are genuinely two different regulatory jobs, which is worth knowing when two quotes differ and only one of them mentions a permit.</p><p>If a contractor is doing the work, the permit is their job: the City's leaks page says your contractor is responsible for obtaining the necessary permits and getting clearances from utility companies. A homeowner doing the work themselves pays $112 plus a $4.50 Safety Codes Council fee, and has to actually live in the home &mdash; it can't be a rental.</p>"
+    },
+    {
+      "q": "The house is from the 1940s. Should I be worried this is a lead pipe?",
+      "a": "<p>Worth asking, and there's an upside buried in it. Calgary's lead connections were used over a narrow window &mdash; the City says primarily between 1939 and 1947, when copper was hard to get during the war &mdash; so a 1940s house is one of the few local vintages where the question is live. Most Calgary service pipes, including in homes built before 1950, are copper.</p><p>The upside is scheduling. The City says it's best to replace the public and private portions at the same time, and that it will wait to replace its side until the homeowner is ready to do theirs. If you're already paying for a trench, that's the moment to have the conversation rather than after your side is backfilled. There's also a free tap water sampling program through 311, running May 1 to September 30.</p>"
+    },
+    {
+      "q": "Can this wait until spring, or do I have to do it in the middle of winter?",
+      "a": "<p>Nobody can answer that for you off a web page, and anyone who tells you confidently either way is guessing. It depends on how fast the line is losing water, whether it's undermining anything, what the City has told you about the 15 days, and frankly on the ground.</p><p>What's fair to say is that a trench 8.5 feet deep in frozen Calgary ground is a harder, slower, more expensive job than the same trench in May, and that frost heave on a backfilled trench is a real thing here. If the leak is small, confirmed and not threatening the house, the sensible move is to ask 311 what the City will accept as a plan rather than assume either that you must dig now or that you can quietly leave it. And if water is actually coming into the house, that's not this page &mdash; that's an <a href=\"/emergency-plumber-calgary/\">emergency</a>.</p>"
+    }
+  ]
+}
