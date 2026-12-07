@@ -1,0 +1,44 @@
+{
+  "path": "/landlord-tenant-plumbing-alberta/",
+  "priority": "0.8",
+  "crumb": "Landlord or tenant",
+  "title": "Landlord or Tenant: Who Pays for Plumbing in Alberta",
+  "og_title": "Who pays for the plumbing in an Alberta rental?",
+  "description": "The Residential Tenancies Act doesn't allocate plumbing repairs. A different Alberta law sets the floor, enforced by a different body.",
+  "h1": "Who pays for plumbing repairs in an Alberta rental, landlord or tenant",
+  "image": "hero-suite.jpg",
+  "image_alt": "Water lines and a floor drain in the utility area of a basement suite in a Calgary rental home",
+  "sidebar_links": [
+    ["/backwater-valve-secondary-suite-calgary/", "Backwater valves &amp; suites"],
+    ["/homeowner-plumbing-permits-alberta/", "DIY plumbing &amp; the law"],
+    ["/sewer-water-line-responsibility-calgary/", "Who owns which pipe"],
+    ["/drain-cleaning-calgary/", "Drain cleaning"],
+    ["/frozen-pipes-calgary/", "Frozen &amp; burst pipes"]
+  ],
+  "faqs": [
+    {
+      "q": "My landlord won't fix a running toilet. Can I just stop paying rent until they do?",
+      "a": "<p>No, and this is the one thing on this whole page worth being blunt about. CPLEA's answer is three words long: &ldquo;No. Even with incomplete repairs, a tenant must continue paying rent on time and in full.&rdquo; They add that &ldquo;if a tenant stops paying rent, they can face eviction.&rdquo; Alberta has no repair-and-withhold right of the kind people have read about in other provinces, and acting as though it does is how a plumbing argument turns into an eviction.</p><p>What you can do instead is claim rather than withhold. If you pay for a repair that was clearly the landlord's, you can ask to be reimbursed and, if refused, apply to Alberta Court of Justice Civil or the Residential Tenancy Dispute Resolution Service. Rent abatement runs through the same bodies.</p><p>And for a running toilet specifically there is a faster lever: a leaking fixture breaches the Minimum Housing and Health Standards, which Alberta Health Services enforces regardless of what your lease says. That route does not require you to win an argument about the lease first.</p>"
+    },
+    {
+      "q": "I'm the landlord. Is the blocked kitchen drain my problem or the tenant's?",
+      "a": "<p>Honestly, the law does not settle it, and anyone who tells you it does has not read it. The tenant's duties in Alberta are to keep the place reasonably clean and prevent damage. The health standards require the drainage kept in proper operating condition and fixtures trapped and vented. Neither of those mentions blockages.</p><p>So it comes down to a question of fact: was something done to the drain, or is something wrong with the drain? Grease, wipes and a pound of coffee grounds are an event. Roots in the lateral, a belly in an old clay line, or a fixture that was never vented properly is a condition of your building, and that is on you.</p><p>The practical advice, which costs you less than the argument will: if it has blocked more than once, put a camera down it before anybody takes a position. A drain that re-blocks is usually telling you about the pipe, not about your tenant &mdash; which is the opposite of how most of these conversations start.</p>"
+    },
+    {
+      "q": "The hot water in my suite is lukewarm. Is there an actual rule, or is that just life in a basement?",
+      "a": "<p>There is an actual rule, and it is a number. The Minimum Housing and Health Standards say all hot running water must be maintained at not less than 46&nbsp;&deg;C and not more than 60&nbsp;&deg;C &mdash; and the wording matters here &mdash; &ldquo;measured at the plumbing fixture.&rdquo;</p><p>At the fixture, not at the tank. That distinction is exactly the basement-suite situation: a long uninsulated run to the far end of the house loses heat, so the tank dial can read perfectly respectable while what comes out of your tap does not meet the standard. Nobody has to take your word for it either. A $15 cooking thermometer in a mug of running hot water settles it in two minutes, and a reading is evidence in a way that &ldquo;it feels cold&rdquo; is not.</p><p>If it is under 46&nbsp;&deg;C, that is a Standards issue and Alberta Health Services is the body that enforces it. If there is no hot water at all rather than lukewarm water, that is a different problem and worth checking the tank first.</p>"
+    },
+    {
+      "q": "How long does a landlord have to fix plumbing in Alberta?",
+      "a": "<p>There is no published deadline, and you should be suspicious of the tables that say otherwise. The tidy tiers you will have seen &mdash; 24 hours for emergencies, one to three business days for urgent, seven to fourteen for routine &mdash; are not in any Alberta statute or regulation. We read the pages publishing them and not one cites a source for the numbers. Several admit, further down the same page, that the Act prescribes no timeline at all.</p><p>What does exist is the public record of Alberta Health Services housing orders, where real deadlines get set case by case. One order from July 2026 gave an owner two days to restore a water supply. A Calgary order from April 2026 did not give a date at all &mdash; it told the owner to &ldquo;immediately undertake and diligently pursue&rdquo; the work and closed the premises until an officer was satisfied.</p><p>So the honest answer is that it depends on how bad it is and who is looking at it. Put your request in writing with a date on it, because every route from there runs on evidence of when you asked.</p>"
+    },
+    {
+      "q": "Can I do the plumbing in my rental myself to save money?",
+      "a": "<p>Probably not, and the reason is a wording question rather than a rule anybody will recite at you. Plumber is a compulsory certification trade in Alberta, so the restricted work needs a journeyperson certificate, a recognized trade certificate, or registration as an apprentice. There is an exemption for owners, but it only reaches property you own and &ldquo;intend only for personal and not-for-profit use.&rdquo;</p><p>A suite you rent out is fairly plainly not personal, not-for-profit use. We read that as the exemption not covering your own repairs in a unit you rent, but we are flagging it as a reasonable reading of the wording rather than settled law &mdash; check with Alberta Apprenticeship and Industry Training if you are about to rely on it.</p><p>The City closes the other door anyway. A homeowner plumbing permit requires that you live in the home or intend to, so you cannot pull one for a rental, and you cannot pull one on a contractor's behalf either.</p>"
+    },
+    {
+      "q": "Who pays if the pipes freeze while the tenant is away over Christmas?",
+      "a": "<p>This is the one that actually comes up in Calgary, and we cannot tell you who wins, because it turns on your lease and your insurance policy rather than on a rule. What we can do is show you where the pieces sit.</p><p>The health standards put a continuous supply of electricity, water and heat on the owner &mdash; unless the rental agreement makes utilities &ldquo;the sole responsibility of the occupant.&rdquo; That carve-out is the whole thing. If the gas account is in the tenant's name and it lapses during a cold snap, the owner's statutory heat duty has been contracted away, and what is left standing is the tenant's duty to prevent damage to the premises.</p><p>Then there is insurance, which is often the bigger number. An Alberta brokerage says most insurers require a vacant home to be checked every 24 to 72 hours for burst-pipe damage to be covered &mdash; that is their position, not every insurer's, so read your own policy. The useful move is to settle all of this in writing in October: who holds the gas account, what happens when the unit sits empty, and where the main shut-off is. Arguing about it in January is the expensive version.</p>"
+    }
+  ]
+}
