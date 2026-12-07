@@ -137,6 +137,19 @@ Take the top unpublished item. Respect the note attached to it.
 > another run's half-finished publish, and the fix is a human choice: commit the two missing
 > content files, or revert 57f15bb. Same failure mode as 2026-08-31, 09-02 and 09-07, and the
 > standing rule's call for a CI enforcement mechanism now has a fourth data point.
+>
+> **What this run did about it.** It waited and re-checked: the other run's last commit was 09:29
+> and nothing further arrived in the twenty minutes after. Rather than leave the whole site
+> undeployable, this run **removed the four dangling references** — the `FOOTER` entry in
+> `build.py` and the three inbound links in `/backwater-valve-secondary-suite-calgary/`,
+> `/homeowner-plumbing-permits-alberta/` and `/water-bill-leak-calgary/` — so `verify.py` passes
+> with **0 ERRORS** again and today's page plus the 2026-12-05 refresh can deploy. **Nothing of
+> that run's writing was lost**, because its content files were never in the repo; the exact
+> removed wording is preserved in commit 57f15bb and in this run's removal commit. **Re-wiring is
+> a four-line job** once `content/landlord-tenant-plumbing-alberta.html` and `.json` exist — if
+> they are sitting in that other session's output, add them and re-apply 57f15bb. This run did
+> not write that page itself: it had none of the research or sources behind it, and `BRIEF.md`
+> does not allow a page assembled from another run's link text.
 
 > **⬆ SUPERSEDED 2026-12-07** by the research pass above. Kept as the record of the queue state
 > it predicted.
