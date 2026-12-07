@@ -139,10 +139,59 @@ Start directly with content. Wrap major sections in `<section>`.
   trenchless service pull, excavation, or hydrovac spot repair. The City gives no cost figures.
   Source: https://www.calgary.ca/water/customer-service/water-service-line-leaks-calgary.html
 
+**Water service line replacement (all confirmed 2026-12-07)**
+- Canonical URL for the leaks page is now `https://www.calgary.ca/water/water-utility/water-service-line-leaks-calgary.html`,
+  titled **"Water service line leaks in Calgary"**. The old `/water/customer-service/` path
+  returned `PROVENANCE_REQUIRED` to the fetcher on 2026-12-07 while the canonical one opened —
+  cite the canonical path.
+- Verbatim from that page: owner must "maintain such Water Service Connections in a state of
+  good repair" (Water Utility Bylaw); "The City requires repairs to be made within 15 days or a
+  remedial order may be issued"; owner is responsible for "arranging for a water contractor to
+  make any necessary repairs" and "paying for the repairs"; **your contractor** is responsible
+  for "obtaining the necessary permits" and "getting clearances from utility companies";
+  **"Fees are applicable to turn the water service off and on"** (no amount published — route to
+  311); these repairs "aren't typically covered by a basic homeowner's insurance policy"; "The
+  City can no longer leave open excavations or trench cages on-site for private contractor use";
+  cost "can be highly variable, depending on the contractor and type of water service repair".
+  Three methods, as the City names them: **service pull** — "trenchless procedure that pulls a
+  replacement water service from the house to the service valve"; **excavating** — "trench
+  excavation from The City's service valve to the house"; **spot repair** — "using the hydrovac
+  procedure", which "allows for repairs at the leak location". Leaks reported through 311, after
+  which "leak locators are then dispatched"; a City Planned Survey also runs scheduled surveys.
+- **Minimum earth cover: 8.5 ft for water services, 4.5 ft for sanitary** — "trench depth and
+  earth cover must comply with the City requirement for frost protection of 8.5 ft for water
+  services". Also: water service piping minimum 1 in (25 mm) and certified for potable water;
+  materials listed in the National Plumbing Code for service trench use; bedding of hard durable
+  particles no larger than 0.75 in, 4 in under the pipe and 12 in over it, and **"bedding in sand
+  is not acceptable"**; native-soil backfill with no rocks or frozen lumps; **"all trenches must
+  be photographed before backfilling"**; a failed inspection means the trench must not be
+  backfilled. Installations follow the City-issued grade slip. **Scope caveat: this page is
+  guidance for infill construction / new servicing under the quick trench method, limited to new
+  single and semi-detached homes.** Do not assert that every line applies to a retrofit — route
+  to 311 and the plumbing and gas technical assistance centre (`Plumbing&Gas.TAC@calgary.ca`).
+  Source: https://www.calgary.ca/development/home-building/plumbing-gas.html (marked updated 4 November 2026)
+- **Lead coordination:** "it is best to replace the public and private water service lines at the
+  same time", and "The City will therefore wait to replace the public line until the homeowner is
+  prepared to replace their private line." The City is responsible for main → property line; "all
+  pipes, solder and fittings on private property are the responsibility of the property owner."
+  Page title is **"Lead and water service lines"**.
+  Source: https://www.calgary.ca/water/water-utility/lead-water-service-lines.html
+- **Service valves:** a damaged or leaking valve is a 311 call and City crews "investigate and
+  complete repairs at no cost" — but if a driveway must be excavated to reach it, "concrete
+  repairs would be at your expense." (Read 2026-12-07 as a stored copy dated 2026-12-04.)
+  Source: https://www.calgary.ca/water/customer-service/service-valves.html
+- **DO NOT STATE:** who pays when an excavation is opened for a suspected private-side leak and
+  the fault turns out to be on the City's side; the amount of the water off/on fee.
+
 **City of Calgary — permits and fees**
 - Homeowner's plumbing permit: **$112 permit fee + $4.50 Safety Codes Council fee = $116.50**,
-  $0 processing fee. Fees increase annually on January 1. *(Re-confirmed unchanged 2026-09-19 -
-  no increase has landed since 2026-01-01; next one due 2027-01-01.)*
+  $0 processing fee. Fees increase annually on January 1. *(Re-confirmed unchanged 2026-12-07 —
+  no increase has landed since 2026-01-01; next one due 2027-01-01, three weeks out, and the
+  figure appears on at least five pages.)* The `trades-permits.html` page is titled
+  **"Homeowner electrical and plumbing permits"** and opened normally on 2026-12-07 after
+  returning `PROVENANCE_REQUIRED` on 2026-10-12, 11-23 and 11-30. It states verbatim that a
+  permit is required when "a plumbing system is constructed, extended or altered" and that
+  **"this includes replacing water and sewer lines in or around the home"**.
 - Homeowner eligibility, all three required: own the home; live in it or intend to reside in
   it (not a rental); do the work yourself (cannot pull a permit on a contractor's behalf).
   Not available for apartment-style condos; individually owned rowhouse/townhouse units need
@@ -324,6 +373,8 @@ is a competitive advantage on this site, not a weakness.
 /home-pipe-materials-calgary/                  What your pipes are made of (pub. 2026-09-23)
 /backwater-valve-installation-calgary/         Backwater valve installation (pub. 2026-10-12)
 /sewer-camera-inspection-calgary/              Sewer camera inspection (pub. 2026-11-23)
+/sewer-cleanout-installation-calgary/          Sewer cleanout installation (pub. 2026-11-30)
+/water-service-line-replacement-calgary/       Water service line replacement (pub. 2026-12-07)
 /about/                                        About / trust
 /contact/                                      Contact & free quote
 ```
