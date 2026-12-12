@@ -762,6 +762,19 @@ authoritative source, four unsourced claims fixed. See PUBLISHED. Details:
 > `review-log.json`.** If it reads 5 December 2026, deployment from `main` is confirmed working
 > and this fourteen-run worry can be closed. If it still reads August, the route is manual and
 > James has to push the built `dist/` himself.
+>
+> **⛔ TRIED 2026-12-12 — THIS CHECK CANNOT BE DONE FROM AN UNATTENDED RUN. Stop asking for it.**
+> Fetching `https://calgaryplumbingquotes.ca/plumber-cost-calgary/` returns `PROVENANCE_REQUIRED`
+> **as a live permission request**, not as the provenance gate described below — and in a scheduled
+> run there is nobody to approve it, so the call simply goes unanswered. The search-then-fetch
+> workaround does not rescue it either: a `WebSearch` for this site's own pages does not return
+> them, so the URL can never acquire provenance from a search result. **Every future Saturday run
+> will hit the same wall.** Closing this question needs one of: James opening the live page himself
+> and saying what the "Last reviewed" line reads; connecting Google Search Console, whose index
+> coverage would answer it indirectly; or a run started from an interactive chat where the
+> permission prompt can be answered. **As of today `review-log.json` holds 2026-12-05 for
+> `/plumber-cost-calgary/` and 2026-12-12 for `/water-bill-leak-calgary/`, so either of those dates
+> appearing on the live site confirms the deploy; "August 16, 2026" means it is not deploying.**
 
 > #### 🔑 FETCHER: `PROVENANCE_REQUIRED` is **not** a dead end — this unblocks the Saturday lane
 >
