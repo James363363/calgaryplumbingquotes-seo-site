@@ -277,18 +277,41 @@ Start directly with content. Wrap major sections in `<section>`.
 - **Unknown**: which neighbourhoods are served by which plant. Do not guess. Tell readers to
   ask 311 if they want to know which plant serves them.
 
-**Water rates and leaks (2026)**
-- Water $1.7409/m³ + $13.83 per 30 days; wastewater $1.9050/m³ + $23.45 per 30 days;
-  stormwater $17.00 per 30 days; typical metered bill $119.21/month. Flat-rate customers pay
-  roughly 68% more than metered.
+**Water rates and leaks (2026 and 2027 — all re-confirmed 2026-12-12)**
+- 2026: water $1.7409/m³ + $13.83 per 30 days; wastewater $1.9050/m³ + $23.45 per 30 days;
+  stormwater $17.00 per 30 days; typical metered bill $119.21/month (19 m³). Flat-rate customers
+  pay roughly 68% more than metered. **Unchanged since 2026-01-01.**
   Source: https://www.calgary.ca/water/water-utility/residential-water-rates-and-billing.html
+- **2027, effective 1 January 2027:** water $1.9903/m³, wastewater $2.4292/m³, stormwater $17.99
+  per 30 days; **both fixed service charges unchanged** at $13.83 and $23.45; typical metered bill
+  **$133.71/month**, which the City puts at +$14.50 / +12.2%.
+  Source: https://www.calgary.ca/water/water-utility/2027-water-rates-and-billing.html
+- 🔑 **Calgary does not meter sewage.** Verbatim from both rate pages: "the wastewater usage is
+  your water usage multiplied by 0.88" (about 88% of water used returns to the wastewater system;
+  the same factor applies year-round). **Any marginal-cost arithmetic MUST apply the 0.88 to the
+  wastewater rate only.** Adding the two usage rates together overstates the cost of a leak by
+  about 7% and is the error this site published from 2026-08-16 until 2026-12-12.
+- **The 88% is a blanket factor, not a measurement of what reached a drain.** The bill page states
+  the residential share is 88% (business 90%, multi-family 95%) and that the percentages
+  "account for water that doesn't enter the wastewater system, such as water used outdoors" — so
+  the outdoor allowance is already inside the factor. **DO NOT state that an outdoor leak, an
+  irrigation line or any other water that never reaches a drain escapes the wastewater charge, or
+  quote a water-only cost for it.** Anything downstream of the meter is billed at the full marginal
+  rate. That claim was published on /water-bill-leak-calgary/ and was removed 2026-12-12.
+  Source: https://www.calgary.ca/water/water-utility/how-to-read-your-water-bill.html
 - City leak benchmark: "A slow leak that takes a minute to fill a 500ml pop bottle can add over
   twenty cubic metres a month." Meter check: shut everything off and watch the flow register.
   Source: https://www.calgary.ca/water/programs/water-leaks-and-basic-repairs.html
-- Derived (show your working): 20 m³ × ($1.7409 + $1.9050) = **$72.92/month ≈ $875/year**.
-  Label this clearly as a calculation from the City's own figures, not a City-published number.
+- Derived (show your working), **2026**: marginal cost $1.7409 + (0.88 × $1.9050) = **$3.4173/m³**,
+  so 20 m³ = **$68.35/month ≈ $820/year**.
+  **2027**: $1.9903 + (0.88 × $2.4292) = **$4.1280/m³**, so 20 m³ = **$82.56/month ≈ $991/year**.
+  Label all of these clearly as calculations from the City's own figures, not City-published numbers.
+- **The reconciliation proof — use it, it is the strongest credibility move on the site.**
+  19 m³ × $1.7409 + 19 × 0.88 × $1.9050 + $54.28 fixed = **$119.21**, exactly the typical bill the
+  City publishes for 2026. The same method on 2027 rates gives $133.70 against the City's $133.71.
+  Without the 0.88, 2026 comes out at $123.55 and neither year reconciles.
 - The City page makes **no** mention of bill credits or leak forgiveness. Say so honestly
-  rather than implying relief exists.
+  rather than implying relief exists. (Re-confirmed 2026-12-12.)
 
 **Frozen pipes**
 - Homeowner owns all repair cost on the private-property portion of the service line,
