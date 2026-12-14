@@ -70,6 +70,109 @@ Take the top unpublished item. Respect the note attached to it.
    before building. The water side of the service had no repair or replacement page at all,
    while the sewer side has had one since 2026-09-21.
 
+8. ~~Backflow testing / cross connection control Calgary~~ — **published 2026-12-14** as
+   `/backflow-testing-calgary/`; see PUBLISHED. Added to this queue by the 2026-12-14 research
+   pass below, **intent verified distinct** against all 36 live pages before building. The site
+   had six pages using the phrase "backflow prevention device" and every one of them meant a
+   **backwater valve** — nothing covered the drinking-water side at all.
+
+> ### ✅ RESEARCH PASS DONE 2026-12-14 — ITEM 8 BUILT — James, please confirm or revert
+>
+> The 2026-12-07 note predicted this run would hit the wall, and it did: **no human pick arrived**
+> (no commit to this repo between 2026-12-12 and today), and the queue was empty again. So this run
+> did what 2026-11-30 and 2026-12-07 did — re-test the inherited leads first, then a fresh
+> keyword/SERP pass on new candidates, intent-checked against all 36 live pages before a word was
+> written — and built the strongest one. **Fourth consecutive run to research and build in the same
+> slot.**
+>
+> #### The two inherited leads, re-checked first
+>
+> - **Hydro jetting Calgary → still NOT BUILT, and the condition was tested again.** Searched for
+>   any City of Calgary or Alberta publication governing residential hydro jetting. **Nothing.** The
+>   SERP is the same three local competitors plus US cost guides. The 2026-11-30 instruction stands:
+>   do not build, and trim `/drain-cleaning-calgary/` first. **This condition has now been tested
+>   and failed three runs running — it may be worth retiring the lead rather than re-testing it a
+>   fourth time.**
+> - **Sewer line locating Calgary → still held.** Gated on Google Search Console, still not
+>   connected. Nothing an unattended run can resolve. **Third lane blocked on GSC.**
+>
+> #### The new candidate, and the intent check against all 36 live pages
+>
+> - **Backflow testing / cross connection control Calgary → BUILT.** *Intent distinct, and the gap
+>   is a vocabulary failure of this site's own making.* A grep for `cross connection` across
+>   `content/` returned **zero** occurrences. A grep for `backflow` returned 11 files — and **every
+>   single hit is sewer-side backwater-valve language**, because the City's basement-flooding
+>   documents call a backwater valve a "back-flow prevention device" and this site copied that
+>   phrasing onto six pages. So the site has three pages about backwater valves and **nothing at all
+>   about keeping contaminants out of the drinking water**, which is what Calgary's Cross Connection
+>   Control Program is actually about. A homeowner who gets a City notice about their irrigation
+>   system lands on our backwater valve page and is sent down the wrong pipe.
+> - **Why it is winnable, and this is the weakest SERP the site has faced since the cleanout page.**
+>   Four searches on homeowner-intent phrasings returned **almost nothing but calgary.ca** — the
+>   program page, the FAQ, the testers page, three PDFs and two stale `/uep/` paths. Exactly **one**
+>   dedicated Calgary competitor page exists (Mr. Rooter's backflow preventer installation page). It
+>   names the Cross Connection Control Program once with no link, cites no bylaw section, quotes a
+>   sub-$300 installation figure with no provenance, and publishes a testing interval that does not
+>   match any figure on the City's own pages. The City's pages, meanwhile, are written for *testers
+>   and businesses* — there is no homeowner-facing page on this subject in Calgary.
+> - **The original angle nobody local has published.** The City's program page has one section for
+>   homeowners and another for businesses and building owners, **and the yearly-testing instruction
+>   is only in the second one.** The honest answer to "does my house need an annual backflow test"
+>   is therefore: the City does not say that, the clear residential case is irrigation under Water
+>   Utility Bylaw s. 39.3e (test at season turn-on), and 311 is the only place that knows what is on
+>   record for your address. The page says exactly that, and says plainly what it could not verify.
+> - **Second useful find: the City publishes a tester list and disowns it.** Roughly 400 registered
+>   companies, updated monthly (1 Dec 2026, next 4 Jan 2027), with a verbatim disclaimer that
+>   inclusion "is not an endorsement of the tester company's business practices or workmanship."
+>   That is a verifiable, linkable resource no competitor surfaces, and it lets the page tell a
+>   reader to check us against a City list rather than trust us.
+> - **Three candidates considered and not pursued**, recorded so they are not re-proposed as fresh:
+>   **reverse osmosis / drinking-water filtration** (`/calgary-hard-water/` owns water quality and
+>   the City's position is that there are no known health effects from calcium and magnesium — the
+>   page would have to argue against its own source); **pressure regulating valve** (rejected
+>   2026-12-07, still rejected, DO-NOT-STATE bars the psi figure it would turn on); **sump pump
+>   installation** (`/sump-pump-calgary/` already runs 2,240 w and is in the Saturday trim queue —
+>   a second URL would split it).
+>
+> #### ⚠️ Queue state after this build: still no standing item
+>
+> Same as the last three runs. **The 2026-12-21 run will face the wall again.** Hydro jetting has
+> now failed its source test three times; sewer locating still needs GSC. **Connecting Google Search
+> Console remains the highest-value non-content task on this list, and it now gates three lanes.**
+>
+> #### 🔑 A correction this run owes the site: six pages conflate two devices
+>
+> Not fixed this run, recorded with the evidence. `/backwater-valve-rebate-calgary/`,
+> `/backwater-valve-secondary-suite-calgary/`, `/basement-bathroom-plumbing-calgary/`,
+> `/homeowner-plumbing-permits-alberta/`, `/sewer-water-line-responsibility-calgary/` and `/`
+> all use "backflow prevention device" to mean a backwater valve. **That is the City's own phrasing
+> on its basement-flooding pages, so it is defensible rather than wrong** — but now that the site
+> has a page on actual backflow prevention, the ambiguity is ours to resolve. Three of the six got a
+> one-clause disambiguating link this run (the two backwater pages and the winterize page, as the
+> required inbound links). **The other three are a Saturday job**, and `BRIEF.md` now carries a
+> vocabulary-trap note so the next writer does not reintroduce it.
+>
+> #### 🟢 Fetcher: every URL opened first time
+>
+> All five sources (program page, FAQ, testers page, tester-list PDF, competitor page) opened
+> without a single `PROVENANCE_REQUIRED`, each after arriving in a `WebSearch` result first — the
+> search-then-fetch procedure recorded on 2026-12-05 and confirmed on 2026-12-07 worked again and
+> should now be treated as settled. Two of them (testers page, tester-list PDF) were served as
+> **stored copies dated 2026-12-13**, not live reads; the page does not claim otherwise.
+>
+> #### ⚠️ Word count: 2,008, eight words over spec
+>
+> Measured by stripping tags and entities, which counts table cells, the CTA and the `.related`
+> block. Trimmed four times from 2,207. Recording the real number rather than rounding it down:
+> for calibration, the same method gives 2,275 for `/water-service-line-replacement-calgary/` and
+> 2,071 for `/sewer-cleanout-installation-calgary/`, **both of which were recorded as in spec** —
+> so either the ceiling is being measured differently by different runs, or the last three Monday
+> pages have all quietly run over. **Worth one human decision: fix the measurement or move the
+> ceiling.**
+
+> **⬆ SUPERSEDED 2026-12-14** by the research pass above. Kept as the record of the queue state
+> it predicted.
+>
 > ### ✅ RESEARCH PASS DONE 2026-12-07 — ITEM 7 BUILT — James, please confirm or revert
 >
 > The 2026-11-30 note below predicted this run would hit the same wall, and it did: **no human
@@ -964,6 +1067,7 @@ jobs, so the lane has produced nothing. See
 
 | 2026-12-07 | `/landlord-tenant-plumbing-alberta/` | homeowner guide | who pays for plumbing repairs rental Alberta / landlord tenant plumbing responsibility | **Wednesday candidate W-B, built after ten dry Wednesdays — see the lane note above for why this run proceeded without a human pick, and revert if that was wrong.** 2,336 words, **136 over the 1,500–2,200 spec**; cut from 3,962 over seven passes, and every remaining line is a citation or part of the corrected arithmetic, so further trimming costs the asset. 13 internal link targets, 11 citations, 6 FAQs. **Intent verified distinct** per the 2026-09-16 note: the suite page owns code and permits, `/sewer-water-line-responsibility-calgary/` owns City-versus-homeowner, and nothing covered landlord versus tenant. **The spine:** every competing page treats this as a tenancy question; it is three questions and the tenancy one is the weakest. CPLEA states verbatim that the *Residential Tenancies Act* **"does not deal specifically with repairs and maintenance"**, so the page separates (1) the RTA and the lease, enforced by the RTDRS, from (2) the **Minimum Housing and Health Standards (M.O. 57/2012)** under the Public Health Act, enforced by Alberta Health Services, from (3) compulsory certification. alberta.ca supplies the hinge: the landlord must keep the premises habitable and *"habitable means the rental premises meet the Minimum Housing and Health Standards under the Public Health Act."* **No local page quotes the Standards' plumbing sections**, so this one publishes them with numbers — 6(a) proper operating condition, 6(b) volume and pressure, 6(c) fixtures **"serviceable, free from leaks, trapped and vented to the outside"**, 8(d) the owner's heat/water/electricity duty **and its carve-out where the lease makes utilities the occupant's sole responsibility** (the Calgary-winter clause), and 9(a) hot water **"not less than 46 degrees C"** and not more than 60 **"measured at the plumbing fixture"** — at the tap, not the tank, which is the basement-suite case and testable in two minutes with a cooking thermometer. **Second contribution: the response-time tables on this SERP are invented.** The competing Calgary plumber and property-manager pages publish 24-hour / 1–3-day / 7–14-day tiers, **none cites a source**, and several admit lower down that the Act prescribes no timeline. Against that the page cites the **AHS Health Enforcement Orders register**: a July 2026 order gave **two days** to *"restore water supply to these housing premises"*, and an April 2026 **Calgary** order gave no date at all — *"immediately undertake and diligently pursue the completion"*, premises closed until an officer was satisfied. Nobody local links that register; owners' names and addresses were deliberately not reproduced. **Third: the 0.88 correction** (lane note above) — the page publishes $68.35/month ≈ $820/yr for a benchmark leak, shows the derivation reconciling to the City's published $119.21 and $133.70-vs-$133.71, and carries the approved 2027 rates. It corrects a figure this site has published since 2026-08-16 and says so on its face. **Fourth:** the only hard plumbing deadline a Calgary landlord faces is the Water Utility Bylaw's **15 days**, verbatim — *"The City requires repairs to be made within 15 days or a remedial order may be issued"* — which is not tenancy law at all. **Stated as unverified rather than asserted:** why the hot-water band is 46–60 °C (no publication explains it, so the page gives the numbers and refuses to supply reasoning); who wins a frozen-pipe dispute (lease and policy, so it maps the duties and declines the conclusion); the owner exemption's reach into a rental (a reasonable reading of *"not-for-profit use by the individual"*, flagged as not settled law, routed to Alberta Apprenticeship); and whether a tenant may deduct repairs from rent (CPLEA's verbatim "No" on withholding, reimbursement route as CPLEA describes it). **`review-log.json` deliberately NOT stamped** — every citation carries its own date on the page instead: 2 December for CPLEA, alberta.ca, the Standards and the AHS orders; **7 December for the four calgary.ca pages and Tradesecrets, opened with the 2026-12-05 run's search-then-fetch workaround**, so the page ships with no unverified citations. The Housing Regulation itself could not be read — `kings-printer.alberta.ca` returns `robots_disallowed`, which is permanent — so **s. 3(1)(b)(iii) is quoted as it appears verbatim inside an AHS order**, and the page says so. Hero `hero-suite.jpg` reused from `/backwater-valve-secondary-suite-calgary/`. Inbound in-body links from `/backwater-valve-secondary-suite-calgary/`, `/homeowner-plumbing-permits-alberta/` and `/water-bill-leak-calgary/`, the latter two reworded in place. **Published in five commits across a concurrency incident** — the wiring went up before the content files (`57f15bb`), the concurrent Monday run correctly removed it as dangling (`65361fe`), and it was restored once the content landed (`f913a0b`). A fresh clone of `main` now builds **36 pages** and `verify.py` passes with **0 ERRORS** (17 warnings, all the known `None` false positive). See the resolution note in the Monday block above; **with concurrent runs, content files go first.** |
 | 2026-12-12 | `/water-bill-leak-calgary/` | refresh | why is my water bill so high Calgary / find a water leak | **Saturday refresh, queue item 5 — the highest-priority item in that queue, and the oldest unreviewed page on the site (2026-08-16, 118 days).** The $875 spine rewrite the 2026-12-07 run asked for is done: title, description, H1, `og_title`, the calculation table, the `.answer` block and FAQ 1 all now carry the City's 0.88 wastewater factor, giving **$3.4173/m³**, **$68.35/month ≈ $820/year**. Trimmed 2,510 → **2,212 w**. `build.py` + `verify.py` pass with **0 ERRORS** (17 warnings, all the known `None` false positive, none on this page). **All four cited sources re-opened; nothing had drifted** — 2026 rates unchanged since January, the 500 ml / 20 m³ benchmark unchanged, the 15-day rule unchanged, no leak-credit program published. **Two new sources added:** the City's dedicated **2027 rates** page (effective 1 Jan 2027: water $1.9903/m³, wastewater $2.4292/m³, stormwater $17.99, typical bill $133.71, +12.2%; the same leak becomes **$82.56/month ≈ $991/year**) — added now rather than deferred to January, because the queue's rule is to refresh *ahead* of the window — and the **how-to-read-your-bill** page, which carries the residential 88% / business 90% / multi-family 95% factors. **Two unsourced claims removed.** (1) The `BRIEF.md` **DO-NOT-STATE** curb-stop claim was live here in *both* files — the body and FAQ 2 — for four months, despite the 2026-09-05 sweep note declaring `/leak-detection-calgary/` the last unchecked page; replaced with the verbatim-supported "owned and operated by The City of Calgary" plus the 311 route. (2) The claim that an outdoor leak is billed water-only at $34.82/month was a reasoning error, not a citation error: the City says the 88% factor *itself* accounts for water that never enters the wastewater system, so there is no second discount — removed, and the page now says the $820 applies outdoors too. **The same arithmetic error was found live on two other pages and fixed:** `/low-water-pressure-calgary/` (identical $72.92/$875 claim) and `/water-softener-installation-calgary/` ($39/$20 regeneration costs derived from the additive $3.6459; recomputed to $37/$19). **Neither was stamped** — only their rate arithmetic was re-verified, not their other facts. **`BRIEF.md` corrected**, since its verified-facts list published the wrong derivation and is the origin of the error on all three pages. **Three internal links added** — `/leak-detection-calgary/` (the most relevant page on the site and previously not linked at all), `/water-service-line-replacement-calgary/`, and the rule-9 body link to the pillar `/`, which this page lacked. Repetition cut: the "meter is inside the house" point appeared four times and now appears once. One superlative hedged. Four citations repointed to canonical `/water/water-utility/` URLs; **no dead links found.** |
+| 2026-12-14 | `/backflow-testing-calgary/` | service / commercial | backflow testing Calgary / backflow preventer Calgary / cross connection control | **Monday item 8, researched and built in the same run — fourth consecutive Monday to do that because the queue was empty again.** 2,008 words, 8 in-body internal links, 6 FAQs. `FOOTER` entry, `review-log.json` stamp, three inbound in-body links and this row all in the same commit as the page; `build.py` + `verify.py` pass with **0 ERRORS** (37 pages, 17 warnings, all the known `None` false positive, none on this page). **Intent verified distinct against all 36 live pages before writing:** `cross connection` returned **zero** hits across `content/`, and all 11 `backflow` hits are sewer-side backwater-valve language — the site had three backwater valve pages and nothing on keeping contaminants out of the drinking water. **Why it is winnable:** four homeowner-intent searches returned almost nothing but calgary.ca (program page, FAQ, testers page, three PDFs, two stale `/uep/` paths), and exactly one dedicated Calgary competitor page exists; it names the Cross Connection Control Program once without a link, cites no bylaw section, quotes a sub-$300 install figure with no provenance, and publishes a testing interval matching nothing on the City's pages. The City's own pages are written for testers and businesses — there is no homeowner-facing page on this in Calgary. **The original angle:** the City's program page has one section for homeowners and another for businesses and building owners, and **the yearly-testing instruction is only in the second one**, so the page refuses to tell readers every Calgary house needs an annual test. What it states instead: homeowners are responsible for ensuring no cross connections exist; the clear residential case is irrigation under **Water Utility Bylaw s. 39.3e** ("A test must be performed at the time the system is turned on at the beginning of each irrigation season"); non-compliance "may result in a violation ticket, a water service cut-off and/or summary conviction"; a plumbing permit is required for a testable device and the City routes you to a qualified trade contractor who is *also* a registered tester; devices have "internal seals, springs and moving parts that are subject to wear and fatigue"; reports go through the SAMS portal and a lapsed tester's report is returned to the owner, leaving the device untested; five business days to repair or replace a device that fails. Also surfaces the City's **List of Tester Companies Registered with The City of Calgary** (~400 companies, updated 2026-12-01, next 2027-01-04) with its verbatim disclaimer that inclusion "is not an endorsement of the tester company's business practices or workmanship" — a verifiable resource no competitor links. Permit fees carried from the 2026-12-07 re-confirmation ($116.50 homeowner; $112 + $9.79/$1,000 contractor). **Stated as unverified rather than asserted:** that every Calgary house needs a device, that a residential in-ground irrigation system must have a *testable* one, any fee for the program, and any price for a test or device — all routed to 311. Competitor hourly ranges labelled self-reported. A `.callout` tells readers who have seen a three- or five-year interval elsewhere to ask which document it comes from. Hero `hero-hosebib.jpg` reused from `/winterize-outdoor-tap-calgary/`, which is topically apt (outside taps are the City's first listed household cross connection). Inbound links from `/backwater-valve-rebate-calgary/`, `/backwater-valve-secondary-suite-calgary/` and `/winterize-outdoor-tap-calgary/` — all three chosen because they were at 6–7 in-body links and had room; `/water-softener-installation-calgary/` was the most apt target but already sits at the rule-9 ceiling of 8. `review-log.json` stamped 2026-12-14 **for this slug only**. All five sources opened first time after arriving via `WebSearch`; the testers page and the tester-list PDF were served as **stored copies dated 2026-12-13** and the page does not claim a live read. **Recorded against this page: six existing pages use "backflow prevention device" to mean a backwater valve** (the City's own basement-flooding phrasing, so defensible rather than wrong); three got a disambiguating clause this run, the other three are a Saturday job, and `BRIEF.md` now carries a vocabulary-trap note. |
 
 ---
 

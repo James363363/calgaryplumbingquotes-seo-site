@@ -183,6 +183,49 @@ Start directly with content. Wrap major sections in `<section>`.
 - **DO NOT STATE:** who pays when an excavation is opened for a suspected private-side leak and
   the fault turns out to be on the City's side; the amount of the water off/on fee.
 
+**Cross connection control / backflow prevention (all confirmed 2026-12-14)**
+- A cross connection is "a permanent or temporary link between our water system and any potential
+  contaminant", and the City says nearly every building in Calgary has one.
+- 🔑 **The program page splits its instructions in two and they are NOT the same.** The homeowner
+  section says homeowners are responsible for ensuring no cross connections on the property could
+  contaminate the supply. The **business and building owner** section is where "installed and tested
+  yearly" by a City-registered tester appears. **DO NOT STATE that every Calgary house needs an
+  annual backflow test** — the City does not say it. That distinction is this page's whole angle.
+- Residential cross connections the City itself lists: outside taps (hose with a sprayer, or left
+  submerged), **in-ground lawn watering (irrigation) systems**, hot tubs and spas, **water
+  softeners**, boilers for in-slab or comfort heating (including solar-tied), handheld showerheads,
+  bidets, laundry sinks, trap seal primers, high-pressure washers.
+- Water Utility Bylaw **s. 39.3e**, quoted on the program page: "A test must be performed at the
+  time the system is turned on at the beginning of each irrigation season." The City also sends
+  reminders ahead of the season to owners of systems it knows about.
+- Non-compliance "may result in a violation ticket, a water service cut-off and/or summary
+  conviction as outlined in the Water Utility Bylaw"; the program page adds owners can be held
+  liable for damages.
+- "A plumbing permit is required to install a testable cross connection control device." The FAQ
+  routes you to a City-qualified trade contractor who is **also** a cross connection control tester
+  and approved to obtain the permit — a narrower pool than the usual homeowner-permit route.
+- Devices have "internal seals, springs and moving parts that are subject to wear and fatigue",
+  which is why they are retested rather than fitted and forgotten.
+- Testers must be registered with City Water Services; reports go in through the **SAMS portal**. If
+  a tester's registration has lapsed, "you can no longer test in the city of Calgary and any test
+  reports received will be returned to the owner of the property" — the device then counts as
+  untested. The testers page sets **five business days** to repair or replace a device that fails.
+- The City publishes a **List of Tester Companies Registered with The City of Calgary** (PDF) —
+  roughly 400 companies, name and phone only, last updated **2026-12-01**, next update dated
+  **2027-01-04**. Verbatim disclaimer: inclusion "is not an endorsement of the tester company's
+  business practices or workmanship", and separately "The City does not endorse or promote
+  certified cross-connection testers, or any contractors for that matter."
+  Sources: https://www.calgary.ca/water/drinking-water/cross-connection.html
+           https://www.calgary.ca/water/drinking-water/cross-connection-faq.html
+           https://www.calgary.ca/water/drinking-water/cross-connection-testers.html
+           https://www.calgary.ca/content/dam/www/uep/water/documents/water-documents/certified-cross-connection-testers.pdf
+- **DO NOT STATE:** that a residential in-ground irrigation system must have a *testable* device
+  (the City lists irrigation as a cross connection but does not say this); any fee for the program;
+  any price for a test or a device; any testing interval other than the two above. Route to 311.
+- ⚠️ **Vocabulary trap.** The City's *basement flooding* documents call a **backwater valve** a
+  "back-flow prevention device", and this site used that phrasing on six pages before 2026-12-14.
+  They are different devices on different pipes. Keep sewer-side and water-side language separate.
+
 **City of Calgary — permits and fees**
 - Homeowner's plumbing permit: **$112 permit fee + $4.50 Safety Codes Council fee = $116.50**,
   $0 processing fee. Fees increase annually on January 1. *(Re-confirmed unchanged 2026-12-07 —
@@ -398,6 +441,8 @@ is a competitive advantage on this site, not a weakness.
 /sewer-camera-inspection-calgary/              Sewer camera inspection (pub. 2026-11-23)
 /sewer-cleanout-installation-calgary/          Sewer cleanout installation (pub. 2026-11-30)
 /water-service-line-replacement-calgary/       Water service line replacement (pub. 2026-12-07)
+/landlord-tenant-plumbing-alberta/             Landlord or tenant: who pays (pub. 2026-12-07)
+/backflow-testing-calgary/                     Backflow testing & cross connections (pub. 2026-12-14)
 /about/                                        About / trust
 /contact/                                      Contact & free quote
 ```
