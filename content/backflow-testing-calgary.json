@@ -1,0 +1,44 @@
+{
+  "path": "/backflow-testing-calgary/",
+  "priority": "0.8",
+  "crumb": "Backflow testing",
+  "title": "Backflow Testing Calgary: What a Home Actually Needs",
+  "og_title": "Backflow testing in Calgary &mdash; who the City's yearly-test rule is actually written for, the irrigation-season bylaw, and the device people confuse it with",
+  "description": "What the City requires of a house, the irrigation-season bylaw, the permit, and why a backwater valve is not a backflow preventer.",
+  "h1": "Backflow testing in Calgary: what the City requires of a house",
+  "image": "hero-hosebib.jpg",
+  "image_alt": "An outdoor tap on the exterior wall of a Calgary home with a garden hose connected to it",
+  "sidebar_links": [
+    ["/backwater-valve-installation-calgary/", "The other backflow device"],
+    ["/water-softener-installation-calgary/", "Softeners and the connection"],
+    ["/winterize-outdoor-tap-calgary/", "Your outdoor tap"],
+    ["/homeowner-plumbing-permits-alberta/", "What you can do yourself"],
+    ["/plumber-cost-calgary/", "What Calgary plumbers charge"]
+  ],
+  "faqs": [
+    {
+      "q": "I got a notice from the City about my sprinkler system. Is this a real thing?",
+      "a": "<p>It's real. The City runs a Cross Connection Control Program, and its program page quotes the Water Utility Bylaw at section 39.3e: a test has to be done when the system is turned on at the start of each irrigation season. The City says it sends reminders ahead of the season to owners of systems it knows about, so a notice landing in spring is the program working rather than someone fishing for business.</p><p>What the notice doesn't tell you is what the City has on record for your particular address, and that's the thing worth knowing before you book anybody. Phone 311, give them your address, and ask what device they have listed and when it was last tested. That call is free and it stops you paying for a test on a device that turns out not to exist, or missing one that does.</p>"
+    },
+    {
+      "q": "Is a backwater valve the same as a backflow preventer? My plumber used both words.",
+      "a": "<p>No, and it's the single most common mix-up on this subject in Calgary &mdash; partly because the City's own documents on basement flooding use the phrase &ldquo;back-flow prevention device&rdquo; for a backwater valve. Both are one-way gates, so the words drift.</p><p>The difference is which pipe and which direction. A backwater valve sits on your sewer line, usually under the basement slab, and stops sewage coming back up when the main surcharges. A backflow preventer sits on your water supply and stops water that's already been somewhere &mdash; a hose in a puddle, an irrigation line, a hot tub &mdash; getting pushed or siphoned back into the drinking water. Different trade visit, different permit application, different test.</p><p>If your basement has flooded or your insurer is asking questions, it's the backwater valve you want. If you've had a City notice or you have in-ground irrigation, it's this one.</p>"
+    },
+    {
+      "q": "Does every house in Calgary need a backflow test every year?",
+      "a": "<p>The City's pages don't say that, and we're not going to say it for them. The program page has one section for homeowners and another for businesses and building owners, and the instruction to have devices tested yearly sits in the second one. What homeowners are told is to make sure there are no cross connections on the property that could contaminate the supply.</p><p>The clear residential case is irrigation, where the bylaw calls for a test at season turn-on. Beyond that, the honest answer is that it depends on whether there's a testable device on your property at all, and 311 is the only place that can tell you what's on record for your address. Be wary of anyone who answers this question about your house without having looked at it or at the City's records.</p>"
+    },
+    {
+      "q": "Can I test it myself, or get my regular plumber to do it?",
+      "a": "<p>Not unless your plumber happens to be registered with the City as a cross connection control tester. The City keeps a list of registered tester companies and publishes it as a PDF &mdash; about 400 of them, updated at the start of each month. Test reports are filed to the City through its portal by the tester, not by you.</p><p>Here's the part that catches people out: if the person who tested your device has let their registration lapse, the City returns the report to the property owner and the device still counts as untested. So you've paid for a test that doesn't exist as far as the City is concerned. Ask for the company's registration before they come out, and check it against the City's list &mdash; which, as the City itself says, confirms registration and nothing about workmanship.</p>"
+    },
+    {
+      "q": "What happens if I just ignore the notice?",
+      "a": "<p>The City is direct about this one. Non-compliance with the Water Utility Bylaw may result in a violation ticket, a water service cut-off, or summary conviction, and the program page adds that property and business owners can be held liable for damages.</p><p>The liability line is the one worth sitting with for a second. If contaminated water from your property reached the main, the problem stops being a fee and starts being somebody else's house. That's an uncommon outcome, but it's the reason the program has teeth in the first place.</p>"
+    },
+    {
+      "q": "Do I need a permit to have one put in, and what does that cost?",
+      "a": "<p>Yes &mdash; a plumbing permit is required to install a testable cross connection control device. The City's FAQ points you to a City-qualified trade contractor who is also a cross connection control tester and is approved to pull the permit, which is a narrower group than &ldquo;any plumber in the phone book.&rdquo;</p><p>On fees, a homeowner's plumbing permit is $112 plus a $4.50 Safety Codes Council fee, so $116.50, re-confirmed as unchanged on December 7, 2026. A contractor's trade permit is $112 processing plus $9.79 per $1,000 of construction value, with the same $116.50 minimum. The schedule is issued per calendar year, so if you're reading this in January, ask whether a 2027 figure has landed rather than assuming the number above is current.</p><p>What the City doesn't publish is any price for the test or the device itself. Treat any figure you're quoted as that company's price, not a going rate.</p>"
+    }
+  ]
+}

@@ -2,6 +2,7 @@
   "_comment": "Date each page's cited facts were last re-checked against their sources. Update a slug ONLY when the sources were actually opened and confirmed. build.py renders these; a slug missing here renders no date at all rather than an unearned one.",
   "reviewed": {
     "about": "2026-08-16",
+    "backflow-testing-calgary": "2026-12-14",
     "backwater-valve-rebate-calgary": "2026-08-16",
     "backwater-valve-secondary-suite-calgary": "2026-08-16",
     "basement-bathroom-plumbing-calgary": "2026-08-16",
