@@ -84,6 +84,7 @@ FOOTER = [
         ("/water-bill-leak-calgary/", "High water bill? Find the leak"),
         ("/leak-detection-calgary/", "Leak detection"),
         ("/water-service-line-replacement-calgary/", "Water service line replacement"),
+        ("/backflow-testing-calgary/", "Backflow testing &amp; cross connections"),
         ("/home-pipe-materials-calgary/", "What your pipes are made of"),
     ]),
     ("Drains, sewers &amp; basements", [
