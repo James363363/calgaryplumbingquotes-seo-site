@@ -1,0 +1,44 @@
+{
+  "path": "/sewer-smell-house-calgary/",
+  "priority": "0.8",
+  "crumb": "Sewer smell",
+  "title": "Sewer Smell in the House: Calgary Causes and Fixes",
+  "og_title": "Sewer smell in a Calgary house &mdash; the City's own trap-seal fix, what a year of it costs, and the one smell that means leave the building",
+  "description": "Why Calgary basements smell in winter, the City's own trap fix, what a year of it costs, and when the smell is a gas leak instead.",
+  "h1": "Sewer smell in the house: what it is, and who you should call first",
+  "image": "hero-drain.jpg",
+  "image_alt": "A basement floor drain in the utility room of a Calgary home, next to the furnace and water heater",
+  "sidebar_links": [
+    ["/drain-cleaning-calgary/", "When drains also gurgle"],
+    ["/backflow-testing-calgary/", "Trap primers and cross connections"],
+    ["/backwater-valve-installation-calgary/", "If sewage came up the drain"],
+    ["/water-bill-leak-calgary/", "The same water arithmetic"],
+    ["/plumber-cost-calgary/", "What Calgary plumbers charge"]
+  ],
+  "faqs": [
+    {
+      "q": "My basement smells like sewage but there's no water anywhere. What is that?",
+      "a": "<p>Almost certainly a dried-out trap, and the City of Calgary says so on its own home maintenance page: the floor drain relies on water to provide a trap seal, and when that water evaporates sewer gas can get into the house. There is a bend in the pipe under every drain that holds a few cups of water, and that water is the only thing between your basement and the sewer. Nothing is broken &mdash; it just evaporated.</p><p>Pour water down the drain and then look to see that water is actually sitting in the pipe. If the smell is gone by tomorrow, that was it. The drains it happens to are the ones nobody uses: the basement floor drain, a laundry tub, a guest shower, a toilet in a bathroom you only open at Christmas.</p>"
+    },
+    {
+      "q": "Is sewer gas actually dangerous, or just unpleasant?",
+      "a": "<p>The City's wording is worth repeating as written: although toxic, the overwhelming stench of sewer gas will likely have you vacating the premises. In other words it is genuinely not good for you, but the smell is so bad that people leave the room long before it becomes a health question. That is the opposite of carbon monoxide, which the City describes as odourless, tasteless, colourless and poisonous &mdash; which is exactly why you need an alarm for that one and only a nose for this one.</p><p>The one thing not to shrug at: the City says the most pungent smell in sewer gas is ammonia. If what you smell is rotten eggs or sulphur, that is the odourant added to natural gas, and the instruction is to leave the building, leave the lights and appliances alone, and call ATCO Gas or 911 from outside. Most articles on sewer smell get this backwards, and in a city of gas furnaces that matters.</p>"
+    },
+    {
+      "q": "Why does this seem to happen in the middle of winter?",
+      "a": "<p>Because the furnace runs for six months and the house gets dry. Standing water in a trap evaporates faster into dry heated air than it does in summer, and the drains most likely to be affected are the ones that get no water between October and April anyway. The two things line up in January.</p><p>You will find pages online that tell you exactly how many weeks a trap takes to dry out. None of them say where the number came from, so treat it as decoration. The City describes the mechanism and gives no timeline, and neither will we. If a room smells and nothing has gone down its drain since the fall, that is your answer regardless of the arithmetic.</p>"
+    },
+    {
+      "q": "How much water should I put down, and does it cost anything?",
+      "a": "<p>About four litres per drain. That figure is the City's own: when its sewer lining crews work on a residential connection, residents are asked to pour about four litres into every floor drain, laundry tub, bathtub and shower drain.</p><p>The cost is the part that surprises people. Six drains at four litres is 24 litres, which on Calgary's 2027 rates works out to about ten cents, or roughly $1.19 if you do it every month for a year. That is our calculation from the City's published rates, not a City figure &mdash; the method is on the page above, including why the wastewater rate applies to 88% of what goes through your meter rather than all of it. Either way, it is the cheapest maintenance in the house by a wide margin.</p>"
+    },
+    {
+      "q": "Should I pour bleach or a drain cleaner down there instead?",
+      "a": "<p>It will not help, because nothing is dirty. The problem is an empty bend in a pipe, and the fix for an empty pipe is water. Caustic drain cleaners are a bad idea in an old Calgary house for separate reasons, and they stay parked in your trap afterwards &mdash; there is more on that on our drain cleaning page.</p><p>If a drain keeps drying out, the City suggests half a cup of mineral oil in the trap, on the logic that the oil does not evaporate as fast as the water so the trap stays wet longer. For a drain that is genuinely never used, the engineered version is a trap seal primer, a small line that keeps it topped up. Worth knowing before you have one fitted: the City lists trap seal primers as cross connections to the drinking water supply, so that is a job for someone who knows how the City treats it, not an afternoon project.</p>"
+    },
+    {
+      "q": "The smell is outside in the yard, not in the house. Still my problem?",
+      "a": "<p>Maybe not at all. If you are in New Brighton, McKenzie Towne, Copperfield or Douglasdale/Douglasglen and the smell drifts in and out with the wind, the City has had an investigation open on that for years. As of December 2026 it says no single source is the biggest contributor &mdash; the Shepard landfill, the composting facility, the biosolids lagoons, stormwater and sewers are all in the mix along with private agricultural and industrial operations nearby.</p><p>Report it to 311 every time it happens, and if you report online, put the exact time, where you were and how long it lasted in the detailed information field. That is what the City asks for and it is what makes the complaint usable. Before you pay anyone to put a camera down your sewer line, it is worth knowing whether what you are smelling is coming from your property at all.</p>"
+    }
+  ]
+}
