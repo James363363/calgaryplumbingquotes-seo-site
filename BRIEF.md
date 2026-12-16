@@ -226,6 +226,44 @@ Start directly with content. Wrap major sections in `<section>`.
   "back-flow prevention device", and this site used that phrasing on six pages before 2026-12-14.
   They are different devices on different pipes. Keep sewer-side and water-side language separate.
 
+**Household sewer odour, trap seals and gas smells (all confirmed 2026-12-16)**
+- 🔑 The City **does** publish homeowner-facing guidance on sewer odour, on
+  `https://www.calgary.ca/property-owners/home-maintenance.html` — **"Home maintenance - electrical,
+  plumbing and gas systems"**, marked updated 10 December 2026. The 2026-09-16 research pass recorded that
+  the City publishes nothing on this; that is no longer true (or was never checked against this page).
+- Verbatim and citable: "The floor drain relies on water to provide a trap seal"; when the water has
+  evaporated "sewer gas can potentially enter the house"; "Plumbing fixtures like floor drains, toilets and
+  sinks have traps"; "If traps become dried out, water seals can be broken, allowing sewer gases to escape";
+  "Although toxic, the overwhelming stench of sewer gas will likely have you vacating the premises"; **"The
+  most pungent smell in sewer gas is ammonia"**; "Sewer gas leaks caused by cracked drain pipes are often
+  accompanied by water"; "Try adding half a cup of mineral oil to the water in your floor drain trap" because
+  "the oil will not evaporate as fast as the water and the trap will remain wet longer"; "Replenishing floor
+  drain traps periodically can help to avoid breaking of the water seal" (**no interval published**);
+  "Calling a professional may be the best option when having difficulty finding a sewer gas leak".
+- ⚠️ **Same page, gas side — the distinction every competitor gets backwards.** "A pungent, rotten egg odour
+  is added to natural gas so it can be detected in the case of a leak." If you smell gas inside, "leave the
+  building immediately, leave lights and appliances alone", then call ATCO Gas or 911 from outside; outside,
+  call ATCO Gas or 911, keep people away, do not smoke or light a flame; go outside immediately if
+  lightheaded, ill, dizzy or nauseous. Carbon monoxide is "odourless, tasteless, colourless and poisonous";
+  on an alarm or symptoms, "leave your house and call 911". **Never describe sewer gas as smelling of rotten
+  eggs on this site** — in Calgary that smell means a gas leak, and the City's own page says so.
+- **Trap refill quantity, from an unexpected City page:** the Sanitary Lateral Lining Program asks residents
+  to pour "about four liters of water into every floor drain, laundry tub, bathtub and shower drain". Also:
+  the sewer connection may be out of service "approximately three hours", with at least 30 minutes' notice.
+  Source: https://www.calgary.ca/planning/water/sanitary-lateral-lining-program.html
+- **Odours in S.E. Calgary** — a live City file, and the honest "it may not be your plumbing" route.
+  Affected communities named: **New Brighton, McKenzie Towne, Copperfield, Douglasdale/Douglasglen.** No
+  single odour source has been identified as the biggest contributor; City infrastructure (Shepard landfill,
+  composting facility, biosolids lagoons, stormwater, sewers) sits alongside private agricultural and
+  industrial activity; in 2025 about **39%** of complaints were attributed to offsite sources west of
+  Shepard. Report to 311 as soon as it happens and every time; online reports should give the exact time,
+  where you were and how long it lasted.
+  Source: https://www.calgary.ca/environment/odours-in-se-calgary.html
+- **DO NOT STATE:** how long a trap takes to dry out (no published figure — every number online is
+  unsourced); that a blocked or frost-capped **vent stack** causes winter drain odour (widely repeated, but
+  no City or published code source was found on 2026-12-16 — `/drain-cleaning-calgary/` still asserts it
+  uncited and is flagged in the Saturday queue); any interval for topping up floor drain traps.
+
 **City of Calgary — permits and fees**
 - Homeowner's plumbing permit: **$112 permit fee + $4.50 Safety Codes Council fee = $116.50**,
   $0 processing fee. Fees increase annually on January 1. *(Re-confirmed unchanged 2026-12-07 —
@@ -443,6 +481,7 @@ is a competitive advantage on this site, not a weakness.
 /water-service-line-replacement-calgary/       Water service line replacement (pub. 2026-12-07)
 /landlord-tenant-plumbing-alberta/             Landlord or tenant: who pays (pub. 2026-12-07)
 /backflow-testing-calgary/                     Backflow testing & cross connections (pub. 2026-12-14)
+/sewer-smell-house-calgary/                    Sewer smell in the house (pub. 2026-12-16)
 /about/                                        About / trust
 /contact/                                      Contact & free quote
 ```

@@ -98,6 +98,7 @@ FOOTER = [
         ("/backwater-valve-secondary-suite-calgary/", "Backwater valves &amp; suites"),
         ("/sump-pump-calgary/", "Sump pumps"),
         ("/sewer-scope-buying-home-calgary/", "Sewer scope before you buy"),
+        ("/sewer-smell-house-calgary/", "Sewer smell in the house"),
     ]),
     ("Winter &amp; emergencies", [
         ("/emergency-plumber-calgary/", "Emergency plumbing"),
