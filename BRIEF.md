@@ -322,16 +322,32 @@ Start directly with content. Wrap major sections in `<section>`.
   backwater protection to meet the minimum requirements." **The advisory itself states it has
   no legal status and cannot serve as official code interpretation — say so on the page.**
   Source: https://www.calgary.ca/content/dam/www/pda/pd/documents/building/advisories/plumbing-advisory-secondary-suites-backwater-valves-and-protection-from-backflow.pdf
-- **As of August 2026 there is no City of Calgary rebate, subsidy or grant for residential
-  backwater valves or sump pumps.** The Climate Ready page discusses both devices and offers
-  no financial incentive. Calgary's only stormwater incentive is a developer program (3+
-  primary housing units, up to $50,000) that does not cover backwater valves or sump pumps.
-  Source: https://www.calgary.ca/development/home-building/stormwater-incentive-program.html
+- **As of December 2026 there is still no City of Calgary rebate, subsidy or grant for
+  residential backwater valves or sump pumps.** Re-verified 2026-12-19 against three City
+  programs. The Climate Ready page discusses both devices and offers no financial incentive.
+  The stormwater incentive remains a **developer** program for multi-residential or mixed-use
+  development in the Established Area, up to **$50,000** for on-site stormwater storage —
+  neither device is an eligible category. **Two drifts recorded 2026-12-19:** the "3+ primary
+  housing units" threshold is **no longer stated** on the On-site Stormwater Funding Pilot page
+  (it names no minimum unit count), and the pilot is now listed as **Full**, with applications
+  waitlisted since **13 February 2026**. Do not restate the 3-unit figure.
+  Sources: https://www.calgary.ca/development/home-building/stormwater-incentive-program.html
+           https://www.calgary.ca/development/home-building/on-site-stormwater-funding-pilot.html
+- ⚠️ **The City does now run a residential plumbing rebate, and it covers none of this.** The
+  **Home Water Savings Rebate Program** (City of Calgary with Green Calgary) pays up to **$150**
+  toward one WaterSense-labelled toilet, bathroom sink faucet or showerhead, one per applicant
+  and address, for fixtures bought and installed on or after **4 August 2026**, running until
+  **28 February 2027** or until roughly 1,500 rebates are allocated. Needs an ENMAX Water
+  Account number. **Explicitly excluded:** water treatment systems (so no softeners), outdoor
+  watering products, irrigation controllers, labour, installation and plumbing services. Sump
+  pumps and backwater valves are not mentioned at all. **Say "no rebate for this device", never
+  "the City has no plumbing rebates".** Confirmed 2026-12-19.
+  Source: https://www.calgary.ca/environment/programs/home-water-savings-rebate-program.html
   For contrast: **EPCOR offers Edmonton homeowners up to $800** for interior or exterior
   backwater valve installation (homes built before 1989 or with prior sanitary backup history,
   first-come first-served).
   Source: https://www.epcor.com/ca/en/ab/edmonton/safety/home/flood-prevention-at-home/backwater-valve-subsidy.html
-  Frame this as "as of August 2026" and tell readers to re-check calgary.ca — absence of
+  Frame this as "as of December 2026" and tell readers to re-check calgary.ca — absence of
   evidence is strong here but not absolute.
 
 **Sump pumps / basement flooding**
@@ -341,8 +357,44 @@ Start directly with content. Wrap major sections in `<section>`.
 - Sump discharge may **not** drain to neighbouring properties, lanes, sidewalks, boulevards,
   streets, or into a foundation drain or weeping tile — per the Community Standards Bylaw.
   Source: https://www.calgary.ca/water/flooding/basement-flooding-and-seepage.html
-- City guidance: replace sump pumps "every 10 years, or sooner."
+- City guidance: replace sump pumps "every 10 years, or sooner." Also verbatim from the same
+  page, added 2026-12-19: **"All sump pumps should have a backup power supply installed"**,
+  by generator or battery system; **"Do not use potable-water powered backup pumps"**; and
+  **"Discharged water should clear the backfill zone of your foundation."**
   Source: https://www.calgary.ca/environment/resources/climate-ready-measures-drainage-and-water-management.html
+- Added 2026-12-19 from the basement-flooding page: position downspouts away from the house and
+  neighbours, **"at least six feet from your foundation"**; landscape so water drains away from
+  the foundation; and **"Basement seepage due to a sump pump malfunction is also the homeowners'
+  responsibility."** The page also notes soil "can act like a sponge or cause the level of the
+  underground water table to rise." **It does NOT distinguish surface water from groundwater** —
+  do not cite it for a claim that most Calgary wet basements are a surface-water problem. That
+  claim was hedged out of `/sump-pump-calgary/` on 2026-12-19; it is unsourced.
+  Source: https://www.calgary.ca/water/flooding/basement-flooding-and-seepage.html
+- 🔑 **Sump discharge to an inside drain — ANSWERED 2026-12-19, this was a DO-NOT-STATE for four
+  months.** Wastewater Bylaw **14M2012** (office consolidation, current to amending bylaw
+  42M2021; s. 19 amended by 9M2015, the clear-water-waste definition by 42M2021) defines
+  **"foundation drainage"** as "water collected beneath the surface of the ground by a foundation
+  drain or weeping tile" and counts it as **"clear water waste"** (water "originating from sources
+  other than wastewater streams", including roof and foundation drainage). **Section 19:** a
+  person must not release, or allow to be released, any clear water waste into the wastewater
+  system unless (a) they hold a permit from the Director, Water Services or the Director, Water
+  Resources, or (b) the clear water waste is foundation drainage connected to the wastewater
+  system **before 1973**. **Schedule "J", s. 19:** offence "Directing, or allowing clear water
+  waste to be directed, into the wastewater system" — minimum penalty **$500**, specified penalty
+  **$1,500**. **Caveats that must travel with this fact:** the bylaw never uses the words "sump
+  pump" (it regulates the water, not the appliance), so the step from foundation drainage to the
+  water in a sump pit is an inference and must be flagged as one; it was read as an office
+  consolidation served from a **stored copy** on 2026-12-19, not a live read; and the page must
+  still route the reader to 311 for their own address. The pre-1973 grandfathering is the reason
+  some older Calgary basements lawfully have that connection — say so, it is the most useful
+  local detail on the subject and no competitor publishes it.
+  Source: https://www.calgary.ca/content/dam/www/uep/water/documents/water-documents/14M2012-wastewater-office-consolidation.pdf
+- Related, and **not** about sump pumps: the City instructs residents to "Drain hot tubs and
+  swimming pools directly into the wastewater drain located in the basement of your residence",
+  and says downspouts and eavestroughs "must not terminate within 2 metres of a surface drainage
+  facility". Bylaw 14M2012 has a separate s. 19.1 offence for releasing pool water without
+  approval. Confirmed 2026-12-19.
+  Source: https://calgary.ca/bylaws/sewers.html
 
 **Water hardness (2025 City data, mg/L CaCO3)**
 - Bearspaw plant: Jan–Mar 151–200 · Apr–Jun 141–192 · Jul–Sep 151–177 · Oct–Dec 168–197
@@ -430,7 +482,9 @@ Start directly with content. Wrap major sections in `<section>`.
 - Whether the City charges to thaw a frozen service line, or charges when 311 dispatches
   crews and the blockage turns out to be private-side.
 - Whether Calgary has a formal damage-claim/compensation process for City-caused backups.
-- Whether discharging a sump pump to the **sanitary** sewer is prohibited in Calgary.
+- ~~Whether discharging a sump pump to the **sanitary** sewer is prohibited in Calgary.~~
+  **RESOLVED 2026-12-19 — see the sump pump block above. This may now be stated, with the
+  caveats recorded there. Do not reintroduce the "we can't verify this" framing.**
 - Whether the City bears liability for boulevard/City-owned tree roots in a private line.
 - Any published City of Calgary distribution water-pressure standard in psi.
 - The re-inspection fee (the published schedule shows arithmetic that doesn't reconcile).

@@ -708,7 +708,11 @@ Seasonal order: refresh **ahead of** the season, not during it.
    title/description/H1/og_title, the calculation table, the FAQ and every derived figure now
    carry the 0.88 wastewater factor. 2,510 → 2,212 w. **2027 rates added** (approved, effective
    1 Jan 2027) rather than deferred to January, because a December reader needs them. See below.
-   `/sump-pump-calgary/` — slightly over spec (2,240 w) ← **next**
+5c. ~~`/sump-pump-calgary/`~~ — **done 2026-12-19**, trimmed 2,240 → **1,994 w**, in spec. All four
+   cited facts re-opened and confirmed; **nothing had drifted.** The run's real find is that the
+   four-month-old DO-NOT-STATE on sump-to-sanitary discharge is **answerable from a primary source** —
+   Wastewater Bylaw 14M2012 s. 19. See below. **Take item 6 next** — and read the note under it about
+   re-checking the traffic before spending the slot.
 5b. **`/drain-cleaning-calgary/` — one uncited claim, found 2026-12-16.** Its "A venting problem" card
    asserts that a blocked or frost-capped vent stack pulls traps dry. The 2026-12-16 run looked for a City
    or published-code source for that while writing `/sewer-smell-house-calgary/` and **found none**, so the
@@ -743,6 +747,91 @@ proper citations, one unverifiable claim removed, trimmed 2,003 → 1,996 w. See
 four cited sources re-opened and confirmed; **no fact had drifted.** Two citations repointed, one
 uncited safety claim given a primary source, and **one fabricated statistic removed**. Trimmed
 1,957 → 1,999 w after additions. See PUBLISHED.
+
+**Done 2026-12-19:** `/sump-pump-calgary/` — queue item 5c, seasonal (refreshed ahead of the spring
+melt window, not during it) and the joint-oldest page on the site at last reviewed **2026-08-16, 125
+days**. **All four cited facts re-opened and confirmed. Nothing had drifted. No dead links — all four
+external URLs on the page resolve and still say what the page claims.** 2,240 → **1,994 w**, inside the
+1,200–2,000 spec. `build.py` + `verify.py` pass with **0 ERRORS** (18 warnings, all the known `None`
+false positive, **none on this page**). `review-log.json` stamped 2026-12-19 — its first honest stamp
+since the original build.
+
+- **Community Standards Bylaw discharge prohibitions — unchanged, verbatim.** Neighbouring property,
+  lane, sidewalk, boulevard, street, foundation drain or weeping tile. Still "As per the Community
+  Standards Bylaw" on the basement-flooding page.
+- **"The City does not pump water out of basements" — unchanged, verbatim**, along with basement
+  flooding being the homeowner's responsibility and the City only assessing.
+- **"Replace your pump every 10 years, or sooner" — unchanged, verbatim.**
+- **"A plumbing permit is required to install a back-flow prevention device" — unchanged, verbatim.**
+- **🔑 THE RUN'S REAL FIND — a four-month-old DO-NOT-STATE is answerable, and the answer is good.**
+  `BRIEF.md` has barred *"whether discharging a sump pump to the sanitary sewer is prohibited in
+  Calgary"* since the original build, and this page spent a whole FAQ and a `.note` block saying so.
+  It is in the **Wastewater Bylaw**, not anywhere a homeowner or a previous run would look: **14M2012
+  s. 19** bars releasing *clear water waste* into the wastewater system except under a Director's
+  permit or where the connection predates **1973**, and the bylaw defines *foundation drainage*
+  ("water collected beneath the surface of the ground by a foundation drain or weeping tile") as clear
+  water waste. **Schedule "J"** sets a $500 minimum / $1,500 specified penalty. The page now has a
+  dedicated section, the FAQ is rewritten, and `BRIEF.md`'s DO-NOT-STATE line is struck with a pointer
+  to the new facts so the next run does not reintroduce the refusal.
+  **Three caveats travel with it and are on the page:** the bylaw never says "sump pump" (it regulates
+  the water, not the appliance) so the inference is flagged as ours; it was read as an **office
+  consolidation served from a stored copy**, not a live read; and the page still routes to 311.
+  **The pre-1973 grandfathering is the genuinely original local detail** — it is why some older Calgary
+  basements lawfully have that connection, and no Calgary competitor publishes it.
+- **🔴 Two unsourced claims hedged out.** The page asserted that *"Calgary's problem water is far more
+  often surface water than groundwater"* and that *"fixing grading and extending downspouts solves more
+  Calgary wet basements than any pump does"*, with the same claim in FAQ 1. The basement-flooding page
+  **does not distinguish surface water from groundwater at all** — it was re-read for exactly this.
+  Both softened to "a good share", and `BRIEF.md` now carries a line warning the next writer off citing
+  that page for the claim. Same class as the unsourced-superlative sweep of 2026-12-05.
+- **Rebate claim re-verified and re-dated August → December 2026, against three City programs**, and
+  **two drifts found on the stormwater side.** The developer stormwater incentive no longer states the
+  **"3+ primary housing units"** threshold `BRIEF.md` carries — the current On-site Stormwater Funding
+  Pilot page names no minimum unit count — and the pilot is now listed as **Full**, waitlisted since
+  **13 Feb 2026**. Both corrected in `BRIEF.md`; the 3-unit figure must not be restated.
+- **⚠️ New, and it changes how the "no rebate" line must be worded site-wide.** The City *does* now run
+  a residential plumbing rebate — the **Home Water Savings Rebate Program**, up to **$150** toward one
+  WaterSense toilet, bathroom faucet or showerhead, fixtures bought on or after 4 Aug 2026, running to
+  **28 Feb 2027** or ~1,500 rebates. It covers neither device on this page, and **explicitly excludes
+  water treatment systems** (so no softeners), outdoor watering products, labour and plumbing services.
+  **Say "no rebate for this device", never "the City has no plumbing rebates".** `BRIEF.md` updated.
+  **`/backwater-valve-rebate-calgary/` still carries the August stamp and has not been re-checked** —
+  it is queue item 6 and this is now one more reason to spend that slot.
+- **Four new verified facts added**, all from the two sources the page already cited and had
+  under-used: downspouts **"at least six feet from your foundation"** (the page previously framed this
+  with an unsourced "two feet" as the problem distance); **"All sump pumps should have a backup power
+  supply installed"** and **"Do not use potable-water powered backup pumps"**, which turn the whole
+  battery-backup section from opinion into sourced guidance; **"Discharged water should clear the
+  backfill zone of your foundation"**, which gives the discharge section a target instead of "far
+  enough from the foundation"; and **"Basement seepage due to a sump pump malfunction is also the
+  homeowners' responsibility."**
+- **The vocabulary trap flagged by the 2026-12-14 Monday run is resolved on this page.** It used
+  "back-flow prevention device" for a backwater valve in both the comparison table and FAQ 6. Both now
+  carry a one-clause disambiguation and a link to `/backflow-testing-calgary/`. **That was a seventh
+  page carrying the conflation — the 2026-12-14 note listed six and did not include this one**, so the
+  grep behind that list missed it. Worth re-running across `content/` rather than trusting the list.
+- **Repetition and generic content cut, not just words.** The whole **"Pedestal or submersible"**
+  section went: two cards and a closing paragraph that could have appeared on a plumbing site in any
+  city, which `BRIEF.md` rule 8 says to cut. The live decision survives where a reader needs it — as a
+  price driver in the costs section, and as a sealed-lid note in the annual-check steps. Also cut: a
+  40-word paragraph about how bad other sites' sump pump pages are (rule 1 — reader-first, and the page
+  proves the point by doing the job), two comparison-table rows restating the prose, and the
+  duplicated "anyone who says every home needs one is selling" line, which FAQ 1 already closes on.
+- **Three internal links added** to pages published since this one went up:
+  `/backwater-valve-installation-calgary/` (2026-10-12), `/backflow-testing-calgary/` (2026-12-14) and
+  `/sewer-smell-house-calgary/` (2026-12-16). **Rule 9's pillar link was missing from the body** — `/`
+  was only in `.related`, the same miss found on `/plumber-cost-calgary/` on 12-05 and
+  `/water-bill-leak-calgary/` on 12-12. **That is three for three: run the site-wide grep the 12-12
+  note asked for.** In-body contextual links now 7, inside the 4–8 band. `sidebar_links` rebuilt.
+- **Word count, measured honestly: 1,994** by stripping tags and entities across the whole fragment,
+  which counts table cells, the CTA and `.related` — the same method that produced the 2,240 this
+  queue recorded, so the two numbers are comparable. Excluding the CTA and the `.related` nav it is
+  **1,896**. Recording both, because the 2026-12-14 note asked for the measurement question to be
+  settled: **the two methods differ by about 100 words on this page, which is enough to explain the
+  "both recorded as in spec" discrepancy it flagged.** Still a human decision — fix the method in
+  `BRIEF.md` or move the ceiling.
+- **Not changed, deliberately:** the business voice, the `tel:` CTA and the `Plumber` schema — see the
+  repositioning-divergence note below, still unresolved and still a decision for James.
 
 **Done 2026-12-12:** `/water-bill-leak-calgary/` — queue item 5, the highest-priority item, and the
 oldest unreviewed page on the site (last reviewed 2026-08-16, 118 days). **All four cited sources
@@ -1091,6 +1180,7 @@ jobs, so the lane has produced nothing. See
 
 | Date | URL | Type | Target query | Notes |
 |---|---|---|---|---|
+| 2026-12-19 | `/sump-pump-calgary/` | refresh | sump pump Calgary | **Saturday refresh, queue item 5c.** Seasonal, ahead of the spring melt window. Joint-oldest page on the site (last reviewed 2026-08-16, 125 days). **All four cited facts re-opened and confirmed; nothing had drifted; no dead links.** 2,240 → **1,994 w**, in spec. `build.py` + `verify.py` pass with **0 ERRORS**. `review-log.json` stamped 2026-12-19. **The run's find: the sump-to-sanitary DO-NOT-STATE is answerable** — Wastewater Bylaw 14M2012 s. 19 bars releasing clear water waste (which the bylaw defines to include foundation drainage from a foundation drain or weeping tile) into the wastewater system except under a Director's permit or a pre-1973 connection; Schedule "J" sets $500 min / $1,500 specified. New section + rewritten FAQ, with the three caveats on the page (the bylaw never says "sump pump"; read as an office consolidation from a stored copy; still routes to 311). `BRIEF.md`'s DO-NOT-STATE line struck. **Two unsourced claims hedged** (surface-water-vs-groundwater, in body and FAQ 1) — the City page does not make that distinction. **Rebate claim re-verified and re-dated to December 2026**, and two drifts found: the stormwater incentive's "3+ units" threshold is no longer published and the pilot is Full/waitlisted since 13 Feb 2026. **New: the City now runs a $150 Home Water Savings Rebate** covering neither device and excluding water treatment systems — so the site must say "no rebate for this device", not "no plumbing rebates". **Four new verified facts** (six-foot downspout distance; backup power supply required; no potable-water backup pumps; discharge must clear the backfill zone). **Backflow/backwater vocabulary disambiguated** — this was a seventh page carrying the conflation the 12-14 note listed six of. **Generic "Pedestal or submersible" section cut** per rule 8, its live content moved to the costs and testing sections. **Three internal links added** to pages published since, plus the missing rule-9 body link to `/` — third page in a row with that miss. |
 | 2026-08-16 | 23 pages — initial build | mixed | — | See `claude/calgaryplumbingquotes-build-summary.md` |
 | 2026-08-22 | `/winterize-outdoor-tap-calgary/` | refresh | — | Saturday refresh: re-verified City sources, trimmed to 2,010 w |
 | 2026-08-24 | `/hot-water-tank-replacement-calgary/` | service / commercial | hot water tank replacement Calgary | **Intent verified distinct** from `/no-hot-water-calgary/` (symptom), `/hot-water-tank-lifespan-calgary/` (informational) and `/water-heater-permit-calgary/` (permit yes/no) — the SERP for this query is served entirely by commercial install-and-cost pages, and the site had none. Cites calgary.ca trades-permits, the City fee schedule, and the City hardness data; competitor price ranges labelled as self-reported. Corrects the "$100–$300 permit fee" figure published by a ranking competitor against the City's actual $116.50. **Hero image `hero-hotwater.jpg` is reused from `/no-hot-water-calgary/`** — all 23 heroes were already assigned 1:1; replace when original photography lands (roadmap M4). |
