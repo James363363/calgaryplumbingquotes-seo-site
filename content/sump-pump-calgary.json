@@ -9,15 +9,27 @@
   "image": "hero-sump.jpg",
   "image_alt": "Submersible sump pump sitting in a lined pit in the concrete floor of a Calgary basement",
   "sidebar_links": [
-    ["/backwater-valve-rebate-calgary/", "Backwater valves & rebates"],
-    ["/sewer-water-line-responsibility-calgary/", "Who owns which pipe"],
-    ["/basement-bathroom-plumbing-calgary/", "Basement bathroom plumbing"],
-    ["/emergency-plumber-calgary/", "Emergency plumbing"]
+    [
+      "/backwater-valve-installation-calgary/",
+      "Backwater valve installation"
+    ],
+    [
+      "/sewer-water-line-responsibility-calgary/",
+      "Who owns which pipe"
+    ],
+    [
+      "/sewer-smell-house-calgary/",
+      "Sewer smell in the house"
+    ],
+    [
+      "/emergency-plumber-calgary/",
+      "Emergency plumbing"
+    ]
   ],
   "faqs": [
     {
       "q": "Do I actually need a sump pump in Calgary?",
-      "a": "<p>Go down and look at your basement floor first. If there's a lined pit with a pipe entering it from below grade, your weeping tile was designed to be pumped and you need a working pump in it. If there's no pit anywhere, your house was built to drain by gravity or shed water at the surface, and plenty of Calgary homes in that category have never had a drop in the basement.</p><p>The bigger truth is that most wet Calgary basements are a surface water problem, not a groundwater problem &mdash; settled grading against the foundation and downspouts dumping two feet from the wall. Fixing those solves more basements than any pump, and it's a fraction of the cost. Anyone who tells you every home in this city needs a sump pump is quoting, not diagnosing.</p>"
+      "a": "<p>Go down and look at your basement floor first. If there's a lined pit with a pipe entering it from below grade, your weeping tile was designed to be pumped and you need a working pump in it. If there's no pit anywhere, your house was built to drain by gravity or shed water at the surface, and plenty of Calgary homes in that category stay dry without one.</p><p>The other thing worth checking before you price hardware is where your water is actually coming from. A good share of it arrives at the surface rather than from below &mdash; settled grading against the foundation, downspouts letting go too close to the wall. The City's own basement-flooding advice starts there, and asks for downspouts at least six feet out from the foundation. Anyone who tells you every home in this city needs a sump pump is quoting, not diagnosing.</p>"
     },
     {
       "q": "Where can I run the discharge pipe? My neighbour is complaining.",
@@ -25,7 +37,7 @@
     },
     {
       "q": "Can I pump the sump water into a drain inside the house?",
-      "a": "<p>We're not going to answer that one, and we'd rather say why than guess. Whether sump discharge may go to the sanitary sewer in Calgary is something we could not confirm from a primary City source, and it's the sort of detail where a confident wrong answer on a plumbing website causes real trouble for the homeowner, not for the website.</p><p>Phone 311 and ask before anyone ties a sump line into an interior drain. It's a two-minute call and it's the only version of this answer worth having.</p>"
+      "a": "<p>Usually not, and the rule is in a place no homeowner would think to look &mdash; the Wastewater Bylaw rather than anything about sump pumps. Bylaw 14M2012 treats <em>foundation drainage</em>, meaning water collected by a foundation drain or weeping tile, as <em>clear water waste</em>, and section 19 says you must not release clear water waste into the wastewater system unless you hold a permit from the Director of Water Services or Water Resources, or the connection was made before 1973. The penalty schedule sets a $500 minimum for directing clear water waste into that system.</p><p>That pre-1973 exception is why some older Calgary basements have exactly that arrangement and are perfectly within the rules: an existing connection is grandfathered. It is not permission to add a new one. The bylaw never uses the words &quot;sump pump&quot; &mdash; it regulates the water, not the appliance &mdash; so for your own address, phone 311 before anyone ties a sump line into an interior drain.</p>"
     },
     {
       "q": "My pump runs but the basement still got wet in February. What happened?",
@@ -37,7 +49,7 @@
     },
     {
       "q": "I have a backwater valve. Do I still need a sump pump?",
-      "a": "<p>They're not interchangeable, and this mix-up costs people basements. A backwater valve is a passive flap on your sewer line that stops sewage flowing back into the house when the City main surcharges. A sump pump actively lifts clean groundwater out of a pit before it reaches your floor. One does nothing about the other's problem.</p><p>If your basement gets damp along the cove joint every spring melt, that's a groundwater and grading issue and a backwater valve won't touch it. If sewage comes up the floor drain during a summer downpour, a sump pump won't touch that either. Some Calgary houses genuinely need both. Note that installing a back-flow prevention device requires a plumbing permit, and as of August 2026 there's no City rebate for either device.</p>"
+      "a": "<p>They're not interchangeable, and this mix-up costs people basements. A backwater valve is a passive flap on your sewer line that stops sewage flowing back into the house when the City main surcharges. A sump pump actively lifts clean groundwater out of a pit before it reaches your floor. One does nothing about the other's problem.</p><p>If your basement gets damp along the cove joint every spring melt, that's a groundwater and grading issue and a backwater valve won't touch it. If sewage comes up the floor drain during a summer downpour, a sump pump won't touch that either. Some Calgary houses genuinely need both. Installing a backwater valve needs a plumbing permit &mdash; the City calls it a &quot;back-flow prevention device&quot; in that rule, which is confusing, because on the drinking-water side the same phrase means a completely different device on a completely different pipe. As of December 2026 there is still no City rebate for either one.</p>"
     }
   ]
 }
