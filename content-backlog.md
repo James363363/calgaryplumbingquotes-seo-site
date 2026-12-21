@@ -76,6 +76,104 @@ Take the top unpublished item. Respect the note attached to it.
    had six pages using the phrase "backflow prevention device" and every one of them meant a
    **backwater valve** — nothing covered the drinking-water side at all.
 
+9. ~~Toilet replacement Calgary~~ — **published 2026-12-21** as `/toilet-replacement-calgary/`;
+   see PUBLISHED. Added to this queue by the 2026-12-21 research pass below, **intent verified
+   distinct** against all 38 live pages before building. The site had three pages about a rebate
+   that does not exist and nothing about the one that does, and zero coverage of the fixture itself.
+
+> ### ✅ RESEARCH PASS DONE 2026-12-21 — ITEM 9 BUILT — James, please confirm or revert
+>
+> **Fifth consecutive run to research and build in the same slot.** The 2026-12-14 note predicted the
+> wall and the wall was there: no commit to this repo between 2026-12-19 and today, no human pick, no
+> standing item. Same procedure as the last four runs — re-test the inherited leads, fresh
+> keyword/SERP pass, intent check against all 38 live pages before a word was written.
+>
+> #### The two inherited leads
+>
+> - **Hydro jetting Calgary → NOT re-tested, and this run recommends retiring the lead.** The
+>   2026-12-14 note said the source condition had failed three runs running and "may be worth retiring
+>   rather than re-testing a fourth time." This run took that at its word rather than spending a fourth
+>   search budget proving the same negative. **Retire it or give it a different unblocking condition.**
+> - **Sewer line locating Calgary → still held.** Google Search Console still not connected. **Fourth
+>   run to record this.** It gates three lanes and it is still the highest-value non-content task here.
+>
+> #### The new candidate, and the intent check against all 38 live pages
+>
+> - **Toilet replacement Calgary → BUILT.** *Intent distinct, and the asymmetry is the argument.* A grep
+>   across `content/` returned **zero** occurrences of `WaterSense` or `water savings rebate` on a site
+>   that carries **three** backwater-valve pages whose whole subject is a rebate that does not exist.
+>   The City's only live residential plumbing rebate had no coverage at all. On the fixture itself:
+>   `/water-bill-leak-calgary/` owns the leaking-toilet *diagnosis* (dye test, flapper, 7 hits),
+>   `/basement-bathroom-plumbing-calgary/` owns a *new* toilet in a *new* bathroom, and
+>   `/homeowner-plumbing-permits-alberta/` owns the permit exemption. **Nobody owned replacing the one
+>   that is there** — the commercial query.
+> - **Why it is winnable, and it is winnable on a different axis than the last four.** This is the most
+>   *contested* SERP this site has targeted: nine-plus dedicated Calgary toilet pages, not the
+>   one-weak-competitor pattern of the cleanout, camera and backflow builds. But two of the strongest
+>   were read in full today and the pattern is the usual one underneath. **ProStar** publishes a
+>   scenario table and a HomeStars "Calgary average" of $836, cites no primary source anywhere, names
+>   the City only as someone to "confirm with," and **does not mention the rebate**. **My Calgary
+>   Plumber** cites a Google search and a Canadian Tire category page, publishes six price ranges that
+>   disagree with each other and two different phone numbers for itself, claims savings of "up to 60%"
+>   with no baseline, and says only that "some programs" offer rebates — check with local authorities.
+>   **Neither mentions the permit rule, the bylaw, or any water arithmetic.** The moat here is not a
+>   thin SERP; it is that a live City rebate with a published remaining count is sitting on the table
+>   and nobody local has picked it up.
+> - **The original contributions.** (1) **The rebate, with the real deadline** — Green Calgary publishes
+>   the remaining count weekly and it stood at **approximately 221 of about 1,500 as of 17 December
+>   2026**, so the money ends this program, not the 28 February date. (2) **The exclusion that
+>   matters** — labour, installation and plumbing services are excluded in writing, so the practical
+>   advice is to get the fixture on its own invoice line *when you book*, and nobody can quote an
+>   installed price "with the rebate applied." (3) **The permit/bylaw seam** — the Water Utility
+>   Bylaw's 4.8 L/flush maximum applies to "renovations that require a plumbing permit," and a
+>   same-spot swap requires no permit, so the page states plainly that it **cannot** tell you the
+>   maximum attaches to a like-for-like replacement and routes it to 311. No competitor goes near this.
+>   (4) **Per-1,000-flush arithmetic** at the correct marginal rate (water + 0.88 × wastewater), 2026
+>   and 2027, with the $119.21 reconciliation shown — against the uncited "up to 60%" claims on the
+>   SERP. (5) **The cleanout trap**, from the City's sewage backup guide: a previous owner's basement
+>   toilet sitting on the cleanout costs you the free test that decides who pays.
+> - **Three candidates considered and not pursued**, recorded so they are not re-proposed as fresh:
+>   **water meter / flat-rate conversion** (the install is the City's job, not a plumber's, and the
+>   content is informational — a Wednesday item at best); **garburator installation** (no City or
+>   Alberta publication found governing them, and the page would rest on trade knowledge);
+>   **pressure regulating valve** (rejected 2026-12-07 and 2026-12-14, still rejected, same
+>   DO-NOT-STATE psi bar).
+>
+> #### 🟢 Fetcher: every URL opened, and three City pages are new to the site
+>
+> Nine URLs, no `PROVENANCE_REQUIRED`, all after arriving in a `WebSearch` result first — the
+> search-then-fetch procedure is settled. **`low-water-use-fixture-requirement.html`,
+> `watersense-high-efficiency-toilet.html` and `repairing-toilets.html` had never been cited here**;
+> all three are now in `BRIEF.md`. The two water-rate pages came as **stored copies dated 19 and 20
+> December** and the page says so. `Homeowner-plumbing-guide.pdf` was opened and is **useless for
+> fixture work** — recorded in `BRIEF.md` so nobody opens it again.
+>
+> #### ⚠️ Word count: the measurement question is now answerable
+>
+> The 12-14 note asked for a human decision on whether the ceiling is being measured differently by
+> different runs. **This run used the 12-14 method** (strip tags and entities, count whitespace tokens,
+> table cells and the CTA and `.related` blocks included). For calibration on that same counter:
+> `/backflow-testing-calgary/` reads **2,034** though its own run recorded 2,008,
+> `/sewer-cleanout-installation-calgary/` reads 2,097 and `/water-service-line-replacement-calgary/`
+> reads 2,268. **So the counters differ by roughly 25 words and the last four Monday pages have all
+> genuinely run over.** This page was trimmed eleven times, from 2,600, to land at the ceiling rather
+> than past it. **The honest fix is a word counter in `verify.py`** so every run measures the same
+> way — a small job that would end this recurring note.
+>
+> #### 🔧 Two fixes this run made outside its own page
+>
+> - **`/backwater-valve-rebate-calgary/` was still dated August 2026 and still published the "three or
+>   more primary housing units" threshold** that `BRIEF.md` has said since 2026-12-19 must not be
+>   restated. Fixed **in both files** (the lesson from the curb-stop saga), re-dated to the 2026-12-19
+>   re-verification, and the short answer now distinguishes "no rebate for this device" from "no
+>   plumbing rebates" per the 12-19 instruction. **`review-log.json` deliberately NOT stamped for that
+>   slug** — this run did not re-open its sources; the 12-19 run did.
+> - **The remaining three pages carrying the backwater/backflow conflation were not touched.** Still a
+>   Saturday job, now eight days old.
+>
+> **⬆ SUPERSEDED 2026-12-14** by this pass. The block below is kept as the record of the queue state
+> it predicted.
+>
 > ### ✅ RESEARCH PASS DONE 2026-12-14 — ITEM 8 BUILT — James, please confirm or revert
 >
 > The 2026-12-07 note predicted this run would hit the wall, and it did: **no human pick arrived**
