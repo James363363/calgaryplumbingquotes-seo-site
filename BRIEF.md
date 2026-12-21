@@ -264,6 +264,66 @@ Start directly with content. Wrap major sections in `<section>`.
   no City or published code source was found on 2026-12-16 — `/drain-cleaning-calgary/` still asserts it
   uncited and is flagged in the Saturday queue); any interval for topping up floor drain traps.
 
+**Toilets, fixtures and the Home Water Savings Rebate (all confirmed 2026-12-21)**
+- 🔑 **The rebate detail, far beyond what the 2026-12-19 note carried.** Up to **$150 toward ONE
+  eligible WaterSense-labelled bathroom fixture** — toilet (not flushometer-valve), bathroom sink
+  faucet or showerhead. One rebate per applicant, per fixture, per household/unit/address.
+  Purchase **and** install on or after **4 August 2026**. Closes **28 February 2027 or when funding
+  runs out, whichever comes first**; funding "expected to support approximately 1,500 rebates."
+  Applicant must "Be a Calgary homeowner or residential water utility account holder" and supply an
+  **ENMAX Water Account number** for the address, plus consent for the City to access that account.
+  The exact model must appear in the **WaterSense Product Search** — the City warns that
+  "WaterSense compliant" wording does NOT confirm a model "has earned the WaterSense label."
+  Receipt must show "the vendor, contractor or plumber name; purchase date," plus the fixture as its
+  own line item with price, taxes and transaction number. **Explicitly excluded: labour,
+  installation, plumbing services and tools**, plus kitchen faucets, bathtub faucets, urinals,
+  flushometer-valve toilets, irrigation controllers, sprinklers, outdoor watering products, water
+  treatment systems and accessories. Administered by **Green Calgary**; the City calls it a limited
+  pilot. For toilets "you may be asked to provide the flush volume if it can be identified from a
+  label or marking inside the tank"; no litres-per-flush minimum is set by the program itself.
+  Sources: https://www.calgary.ca/environment/programs/home-water-savings-rebate-program.html
+           https://www.greencalgary.org/programs/hwsrp
+- ⏳ **Green Calgary publishes the remaining count weekly, and it is the real deadline.**
+  "As of December 17th, 2026, approximately 221 rebates remain," updated weekly; payment "within 8
+  to 10 weeks of submitting a complete application," cheques slower than e-transfers. **This number
+  goes stale fast — re-read it before repeating it, and never carry it forward from this file.**
+- **Low water use fixture requirement.** Calgary's **Water Utility Bylaw** requires low water use
+  fixtures: toilets "No greater than 4.8 litres per flush", urinals 1.9 L/flush, kitchen and bath
+  faucets 5.7 L/min, showerheads 7.6 L/min, public restroom faucets 1.9 L/min, and "Once through
+  cooling systems are no longer allowed." **Scope, and this is the whole nuance:** the page says it
+  applies to "All new homes and commercial construction, including renovations that require a
+  plumbing permit." A same-spot fixture swap needs **no** permit, and the page does **not** say the
+  maximum attaches to a like-for-like replacement in an existing home. **DO NOT STATE that it
+  does** — route to 311. No effective date is published; no bylaw section number is given.
+  Source: https://www.calgary.ca/water/programs/low-water-use-fixture-requirement.html
+- **Older toilets:** the City states an older toilet "can flush as much as 13-20 litres of water per
+  flush." Toilet leak test, verbatim: "If the water changes colour, you've got a leak," and
+  "If coloured water appears in the bowl after 15-20 minutes, it means your toilet valve is
+  leaking." "A worn out flapper is the most common culprit for a leaky toilet"; a hardened flapper
+  is due for replacement; a kinked chain "should be replaced with a ball-type chain"; a waterlogged
+  float or float assembly is the other common fault; on dual-flush it is "a worn out flush valve
+  seal at the base of the centre canister." **No figure is published for water lost to a toilet
+  leak** — use the City's generic 500 ml / 20 m³ benchmark instead.
+  Source: https://www.calgary.ca/uep/water/water-conservation/indoor-water-conservation/water-leaks-and-basic-repairs/repairing-toilets.html
+- **Rough-in measurement, the City's own method:** measure "from the bolts on the base of the toilet
+  to the wall behind the toilet," and "if there are two sets of bolts, measure from the set closest
+  to the wall." The page lists drainline carry, footprint, height, rough-in, performance and
+  warranty as selection factors and points to map-testing.com for flush performance, but publishes
+  **no MaP score, bowl height or trapway figures**. Its worked example for estimating an old tank's
+  volume (width × depth × height in cm ÷ 1,000) did not reconcile when read on 2026-12-21 — do not
+  reproduce its arithmetic.
+  Source: https://calgary.ca/water/programs/watersense-high-efficiency-toilet.html
+- **From trades-permits.html, new to the site 2026-12-21:** among the final-inspection requirements
+  the City lists "Provide a shut-off valve for all toilets," "Install and ensure all fixtures and
+  equipment are ready for use," and "Seal all piping designed for future fixtures with an approved
+  plug or cap."
+- **DO NOT STATE:** any City instruction for disposing of an old toilet (the what-goes-where entry
+  for ceramic and porcelain covers *housewares*, not fixtures — it sends oversized items to an Eco
+  Centre with charges applying, and that is as far as it goes); that Calgary hard water shortens
+  flapper or fill-valve life (no City or manufacturer source found — the trade's explanation only);
+  any Calgary toilet installation price as fact. The `Homeowner-plumbing-guide.pdf` brochure was
+  opened 2026-12-21 and contains **nothing** on fixtures — do not cite it for toilet work.
+
 **City of Calgary — permits and fees**
 - Homeowner's plumbing permit: **$112 permit fee + $4.50 Safety Codes Council fee = $116.50**,
   $0 processing fee. Fees increase annually on January 1. *(Re-confirmed unchanged 2026-12-07 —
@@ -536,6 +596,7 @@ is a competitive advantage on this site, not a weakness.
 /landlord-tenant-plumbing-alberta/             Landlord or tenant: who pays (pub. 2026-12-07)
 /backflow-testing-calgary/                     Backflow testing & cross connections (pub. 2026-12-14)
 /sewer-smell-house-calgary/                    Sewer smell in the house (pub. 2026-12-16)
+/toilet-replacement-calgary/                   Toilet replacement and the $150 rebate (pub. 2026-12-21)
 /about/                                        About / trust
 /contact/                                      Contact & free quote
 ```
