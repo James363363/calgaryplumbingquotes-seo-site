@@ -1,0 +1,43 @@
+{
+  "path": "/toilet-replacement-calgary/",
+  "priority": "0.8",
+  "crumb": "Toilet replacement",
+  "title": "Toilet Replacement Calgary: Cost, Permit & $150 Rebate",
+  "og_title": "Replacing a toilet in Calgary — the permit rule, the rebate and the real saving",
+  "description": "What a toilet replacement costs in Calgary, when a permit is needed, and how the City's $150 WaterSense rebate works before the funding runs out.",
+  "h1": "Replacing a toilet in Calgary: the permit rule, the rebate, and what it actually saves",
+  "image": "hero-diy.jpg",
+  "image_alt": "A homeowner working on bathroom fixture plumbing beneath a vanity in a Calgary house with basic hand tools",
+  "sidebar_links": [
+    ["/water-bill-leak-calgary/", "Why your water bill jumped"],
+    ["/homeowner-plumbing-permits-alberta/", "What you can legally plumb yourself"],
+    ["/basement-bathroom-plumbing-calgary/", "Basement bathroom plumbing"],
+    ["/plumber-cost-calgary/", "What Calgary plumbers charge"]
+  ],
+  "faqs": [
+    {
+      "q": "Can I just swap the toilet myself, or does the City need to know?",
+      "a": "<p>You can do it yourself. The City lists &quot;replace existing faucets and fixtures&quot; among the work that needs no plumbing permit, alongside repairing a leak and clearing a blockage. A new toilet on the existing flange, in the existing spot, is fixture work.</p><p>Where it changes is if the toilet moves. Shifting the drain, opening a wall, or touching the venting is altering the plumbing system, and that does need a permit &mdash; a homeowner's one runs $112 plus the $4.50 Safety Codes Council fee, $116.50 in total, and those fees are issued per calendar year so expect a 2027 number in January. One thing worth doing while the water is off either way: if there is no shut-off valve on the toilet's supply line, put one in. The City's own final-inspection list for permitted work asks for a shut-off valve on every toilet, and in an older Calgary bathroom there often isn't one.</p>"
+    },
+    {
+      "q": "Is the $150 rebate worth the paperwork?",
+      "a": "<p>If you were replacing the toilet anyway, yes, and you should move on it. The City and Green Calgary pay up to $150 toward one WaterSense-labelled toilet, bathroom sink faucet or showerhead bought and installed on or after August 4, 2026. It closes February 28, 2027 or when the money runs out, and Green Calgary publishes the count: roughly 221 rebates left as of December 17, 2026, out of about 1,500. That number updates weekly, so check it before you plan around it.</p><p>Two traps. First, it pays for the fixture only &mdash; labour, installation and plumbing services are excluded in writing, so nobody can quote you an installed price &quot;with the rebate&quot; in it. Second, the receipt has to itemise the fixture on its own line with its price, taxes and the transaction number. If your plumber supplies the toilet and invoices you one figure for the whole job, you have nothing to submit. Ask for it split when you book. You will also need the ENMAX Water Account number for the address, and payment takes 8 to 10 weeks.</p>"
+    },
+    {
+      "q": "It only runs now and then. Replace it or fix it?",
+      "a": "<p>Test it before you spend anything. Drop food colouring or a dye tab into the tank, leave it, and look in the bowl &mdash; the City's wording is that if the water changes colour you have a leak, and colour showing up within 15 to 20 minutes points at the valve. That test costs nothing and settles it.</p><p>Most intermittent running is the flapper, and the tell is texture: if it has gone hard where it used to be soft, it is done. A kinked chain wants replacing with a ball-type one. A waterlogged float, or the seal at the base of the centre canister on a dual-flush, are the other usual suspects. All of those are cheap parts. Replace the whole toilet when the porcelain is cracked, when it rocks because the flange or subfloor has gone, or when nobody stocks parts for it any more.</p>"
+    },
+    {
+      "q": "Will a low-flow toilet actually cut my water bill?",
+      "a": "<p>A bit, and less than you have been told. Work it out from the City's own numbers rather than a percentage on a sales page. An older toilet, the City says, can use as much as 13 to 20 litres a flush; a new one is at or under 4.8. Calgary doesn't meter sewage &mdash; the City bills wastewater as your water use times 0.88 &mdash; so a cubic metre really costs $3.4173 in 2026 and $4.1280 from January 1, 2027.</p><p>That works out to about $28 saved per thousand flushes coming off a 13-litre toilet in 2026, or about $52 coming off a 20-litre one, rising roughly 20 per cent in 2027 with the new rates. Real money over years, nothing you will notice next month, and the fixed water, wastewater and stormwater charges on your bill do not move at all. If your bill has actually jumped, that is a leak, not a fixture choice &mdash; a toilet leaking silently past the flapper is in a different league from one that merely flushes a lot.</p>"
+    },
+    {
+      "q": "The new one rocks and the floor feels soft. Now what?",
+      "a": "<p>Stop using it and get somebody to pull it back off. A toilet should sit solid; rocking usually means the closet flange it bolts to has corroded or broken, or the subfloor around it has been getting wet for a long time. Shimming it and tightening the bolts harder is how a cracked flange becomes a leak into the ceiling below.</p><p>This is also the honest reason nobody can price your job over the phone. What is under the toilet is invisible until it is off the floor, and a flange repair or a patch of subfloor is the difference between an hour's work and a day's. Get the quote to say in writing what happens, and what it costs, if the flange turns out to be gone.</p>"
+    },
+    {
+      "q": "Who takes the old toilet away?",
+      "a": "<p>Ask, because it is often not in the price. Plenty of quotes cover removing the old toilet from the bathroom and leave it sitting in your garage.</p><p>We could not find a City instruction covering a toilet specifically. The what-goes-where entry for ceramic and porcelain is about housewares rather than fixtures, and it says oversized items go to a City Eco Centre with charges applying. So the honest answer is to confirm with 311 or the Eco Centre before you load it into the car, and to settle the question with whoever is doing the work beforehand.</p>"
+    }
+  ]
+}
