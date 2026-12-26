@@ -391,6 +391,21 @@ Start directly with content. Wrap major sections in `<section>`.
   housing units" threshold is **no longer stated** on the On-site Stormwater Funding Pilot page
   (it names no minimum unit count), and the pilot is now listed as **Full**, with applications
   waitlisted since **13 February 2026**. Do not restate the 3-unit figure.
+  **⚠️ Re-verified 2026-12-26, and the 3-unit figure was STILL LIVE in the table on
+  `/backwater-valve-rebate-calgary/`** — the 2026-12-21 run recorded fixing it "in both files"
+  but only caught the `.json`. Removed from the `.html` on 2026-12-26. *When a note says a claim
+  was fixed in both files, grep for it anyway.*
+  **New 2026-12-26: the citation for the $50,000 and the eligibility must now be the PILOT page,
+  not the incentive page.** `stormwater-incentive-program.html` has been rebuilt as a hub listing
+  three pilots (On-site Stormwater Funding Pilot, Stormwater Extension Pilot, Plug & Play On-site
+  Stormwater Designs) and **no longer carries the $50,000 figure or any eligibility criteria at
+  all**. Those now live only on the pilot page, which states: multi-residential or mixed-use
+  developments with multi-residential components, in the Established Area, that include on-site
+  stormwater storage meeting City requirements; reimbursement of construction costs **up to
+  $50,000**; eligible categories are storage, pipes and connections, manholes/inlets,
+  excavation/backfill, construction labour and engineering/design; **not** eligible are
+  administrative, financing, legal, marketing and land-acquisition costs. Backwater valves and
+  sump pumps are not mentioned.
   Sources: https://www.calgary.ca/development/home-building/stormwater-incentive-program.html
            https://www.calgary.ca/development/home-building/on-site-stormwater-funding-pilot.html
 - ⚠️ **The City does now run a residential plumbing rebate, and it covers none of this.** The
@@ -404,8 +419,16 @@ Start directly with content. Wrap major sections in `<section>`.
   "the City has no plumbing rebates".** Confirmed 2026-12-19.
   Source: https://www.calgary.ca/environment/programs/home-water-savings-rebate-program.html
   For contrast: **EPCOR offers Edmonton homeowners up to $800** for interior or exterior
-  backwater valve installation (homes built before 1989 or with prior sanitary backup history,
-  first-come first-served).
+  backwater valve installation, first-come first-served and subject to available funding.
+  **🔴 Corrected 2026-12-26 — the eligibility is conjunctive, not alternative.** This brief and
+  `/backwater-valve-rebate-calgary/` both said "built before 1989 **or** with prior sanitary
+  backup history". EPCOR's page requires the home to be **built before 1989 AND to have a history
+  of basement flooding from sanitary sewer backup AND to be in an Edmonton area with previous
+  neighbourhood flooding**, plus no backwater valve already installed, no earlier subsidy at that
+  address, and a separately serviced single-family home or duplex. Do not restate the "or".
+  Also as of 2026-12-26: **EPCOR's pre-approval inspection by its Flood Prevention team is
+  "suspended until further notice"**, with the other eligibility requirements still applying.
+  (Read as a stored copy dated 25 December 2026, not a live read.)
   Source: https://www.epcor.com/ca/en/ab/edmonton/safety/home/flood-prevention-at-home/backwater-valve-subsidy.html
   Frame this as "as of December 2026" and tell readers to re-check calgary.ca — absence of
   evidence is strong here but not absolute.

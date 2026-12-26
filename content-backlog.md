@@ -816,8 +816,11 @@ Seasonal order: refresh **ahead of** the season, not during it.
    or published-code source for that while writing `/sewer-smell-house-calgary/` and **found none**, so the
    new page declines the claim. Source it or soften it. Small job; fold it into the next pass on that page
    rather than spending a Saturday slot on it.
-6. **`/backwater-valve-rebate-calgary/` and `/basement-bathroom-plumbing-calgary/`**
-   — *added 2026-09-01.* The site's two joint-best organic pages (7 sessions each of 19).
+6. **~~`/backwater-valve-rebate-calgary/`~~ and `/basement-bathroom-plumbing-calgary/`**
+   — *added 2026-09-01.* **Rebate half done 2026-12-26** — all four cited sources re-opened, three
+   drifts found and fixed, 1,912 → **2,000 w**. See below. **`/basement-bathroom-plumbing-calgary/`
+   is the remaining half of this item — take it next.** It is still on the 2026-08-16 stamp.
+   The site's two joint-best organic pages (7 sessions each of 19).
    Not stale, not over spec, nothing wrong with them — the case for a pass is that
    strengthening a page that already draws beats betting a new URL that doesn't.
    **Deliberately placed below the seasonal items**, which are time-boxed by the October
@@ -845,6 +848,82 @@ proper citations, one unverifiable claim removed, trimmed 2,003 → 1,996 w. See
 four cited sources re-opened and confirmed; **no fact had drifted.** Two citations repointed, one
 uncited safety claim given a primary source, and **one fabricated statistic removed**. Trimmed
 1,957 → 1,999 w after additions. See PUBLISHED.
+
+**Done 2026-12-26:** `/backwater-valve-rebate-calgary/` — queue item 6 (the rebate half), the
+joint-oldest page on the site at last reviewed **2026-08-16, 132 days**, and one of the two
+joint-best organic pages. **All four cited sources re-opened. Three facts had drifted and one
+barred claim was still live. No dead links — all four external URLs resolve.** 1,912 → **2,000 w**
+by the inclusive method (1,864 excluding the CTA and `.related`), inside the 1,200–2,000 spec both
+ways. `build.py` + `verify.py` pass with **0 ERRORS** (18 warnings, all the known `None` false
+positive). `review-log.json` stamped 2026-12-26 — **its first honest stamp since the original
+build**, and the stamp the 2026-12-21 run deliberately withheld because it had not re-opened the
+sources. This run did.
+
+- **🔴 THE BARRED "3+ PRIMARY HOUSING UNITS" THRESHOLD WAS STILL LIVE ON THIS PAGE.** `BRIEF.md`
+  has said since 2026-12-19 that it must not be restated, and the **2026-12-21 Monday note records
+  fixing it "in both files (the lesson from the curb-stop saga)"** — but it only caught the
+  `.json`. The `.html` comparison table still published it today, five days later. Removed, and the
+  row now carries what the pilot page actually says. **A grep across all 39 pages confirms it is
+  now absent site-wide.** *Lesson, and it is the curb-stop lesson again one turn later: a note
+  saying a claim was fixed in both files is not evidence that it was. Grep for it anyway.*
+- **🔴 DRIFT — the stormwater incentive page has been rebuilt and no longer carries the facts this
+  page cited it for.** `stormwater-incentive-program.html` is now a hub listing three pilots
+  (On-site Stormwater Funding Pilot, Stormwater Extension Pilot, Plug & Play On-site Stormwater
+  Designs) and states **no eligibility criteria and no dollar figure at all**. Both the $50,000 and
+  the eligibility now live only on the **On-site Stormwater Funding Pilot** page, which gives:
+  multi-residential or mixed-use development in the Established Area with on-site stormwater
+  storage built to City requirements, reimbursement of construction costs **up to $50,000**, and
+  **no minimum unit count anywhere on the page**. Citations repointed to the pilot page and the
+  page now says in its confidence note that they moved. **This is the second time in three weeks a
+  calgary.ca reorganisation has silently moved a fact out from under a citation** — the 12-12 run
+  found the same with the water-service-line paths.
+- **🔴 DRIFT — the one Calgary program the page describes is not accepting applications, and the
+  page did not say so.** The pilot is listed as **Full**, with new applications **waitlisted since
+  13 February 2026**. `BRIEF.md` recorded this on 12-19; the page never did. It now has a "Taking
+  applications?" row, and the section opener says it plainly. A reader who went looking for the
+  program on the strength of the old wording would have found a closed door.
+- **🔴 DRIFT — the EPCOR eligibility was published as an OR and it is an AND.** The page said
+  "Homes built before 1989, **or** with a history of sanitary backup". EPCOR requires the home to
+  be **built before 1989 AND to have a history of basement flooding from sanitary sewer backup AND
+  to be in an Edmonton area with previous neighbourhood flooding** — plus no valve already
+  installed, no earlier subsidy at that address, and a separately serviced single-family home or
+  duplex. The error made Edmonton's program sound roughly twice as reachable as it is, which
+  matters on a page whose argument rests on the Calgary/Edmonton contrast. Corrected in the table
+  and in a new short paragraph, and **`BRIEF.md` carried the same "or" and is corrected too**.
+  Also new: **EPCOR's pre-approval inspection is "suspended until further notice"** — in the table.
+  (EPCOR read as a **stored copy dated 25 December 2026**, not a live read; the caption says so.)
+- **✅ NOT DRIFTED — the three facts the page's spine actually rests on.** The climate-ready page
+  still carries *"A plumbing permit is required to install a back-flow prevention device"*
+  verbatim, still covers both devices at length, and **still attaches no money to either** — which
+  is the negative claim this whole page exists to make, so it is the one worth re-testing. The
+  plumbing advisory is unchanged: **NPC 2020 s. 2.4.6.4**, the one-normally-open-valve-per-dwelling
+  -unit rule, the "Advisory Bulletins have no legal status" disclaimer, still dated **4 October
+  2022**. The **Home Water Savings Rebate** is still open, still **$150**, still **28 February
+  2027** or ~1,500 rebates, still excludes labour, installation and plumbing services. So the
+  "no rebate for this device, not no rebates at all" wording the 12-19 run mandated still holds.
+- **⚠️ `og_title` had been stale for four months.** It read *"(Aug 2026)"* while the body, the
+  `description` and the `.answer` block all said December 2026 — so the page was advertising an
+  August answer in link previews and social cards. Now `(Dec 2026)`. **Grepped the other 38 pages
+  for dated `og_title` strings — this was the only one**, so the class of error is closed, not
+  just this instance.
+- **Repetition cut, not just words.** The new verified material added ~300 words, which took the
+  page to 2,212 and over the ceiling, so it was trimmed back fourteen times across the whole
+  fragment rather than by deleting the new facts. Steps 1 and 2 of the "do I already have one"
+  list restated each other and are merged; the source line under the cards repeated the card's own
+  "confirm with 311 or the Technical Assistance Centre" instruction and no longer does; the
+  post-table paragraph restated the table and is halved; the `/plumber-cost-calgary/` clause
+  repeated this page's own "no published figure is authoritative" thesis and is cut to the link.
+- **Internal links: 9 → 8, and `/sewer-camera-inspection-calgary/` (pub. 2026-11-23) added.** The
+  page was already **one over rule 9's 4–8 ceiling** before this run, which no previous note
+  caught, so the camera link — the obvious missing one, on a page with a "camera the line" step —
+  could only go in by taking two out. Removed: the ownership link in the "is the line fit for it"
+  bullet (triple-covered — it is in `sidebar_links` and `.related` already) and the
+  basement-development link in the "Timing" bullet. **Both were surfaced in `.related` instead**,
+  where `/basement-bathroom-plumbing-calgary/` was oddly missing given it is this page's sibling
+  in queue item 6. Rule 9's pillar link **was** present in the body — the first page in four
+  Saturdays where it wasn't missing.
+- **Not changed, deliberately:** the business voice, the `tel:` CTA and the `Plumber` schema — see
+  the repositioning-divergence note below, still unresolved and still a decision for James.
 
 **Done 2026-12-19:** `/sump-pump-calgary/` — queue item 5c, seasonal (refreshed ahead of the spring
 melt window, not during it) and the joint-oldest page on the site at last reviewed **2026-08-16, 125
