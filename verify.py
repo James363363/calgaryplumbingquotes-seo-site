@@ -4,6 +4,7 @@ import json
 import os
 import re
 import sys
+from html import unescape
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -194,7 +195,38 @@ orphans = [u for u in pages if u not in linked and u != "/"]
 if orphans:
     errors.append("orphan pages (no inbound internal links): %s" % orphans)
 
+# --- body word count (informational — one counter so every run measures the same way)
+# BRIEF.md specifies 1,200-2,000 words of body content. Measured on the source
+# fragment in content/, with tags stripped and entities decoded, counting
+# whitespace tokens. Table cells, the CTA and the .related block are included.
+# Reported, never raised: it is neither an ERROR nor a WARNING, because an
+# over-long page is an editorial problem rather than a broken build, and 29 of
+# 37 pages were over the ceiling the day this was added.
+WORD_MIN, WORD_MAX = 1200, 2000
+WORD_EXEMPT = {"index", "about", "contact"}
+counted = {}
+for fn in sorted(os.listdir(os.path.join(ROOT, "content"))):
+    if not fn.endswith(".html"):
+        continue
+    slug = fn[:-5]
+    if slug in WORD_EXEMPT:
+        continue
+    with open(os.path.join(ROOT, "content", fn), encoding="utf-8") as fh:
+        body = fh.read()
+    text = unescape(re.sub(r"<[^>]+>", " ", body))
+    n = len(text.split())
+    counted[slug] = n
+
+off_spec = sorted(((n, s) for s, n in counted.items()), reverse=True)
+off_spec = [(n, s) for n, s in off_spec if n < WORD_MIN or n > WORD_MAX]
+
 # --- report
+if counted:
+    print("Body word counts: %d pages, %d-%d words, %d outside the %d-%d spec"
+          % (len(counted), min(counted.values()), max(counted.values()),
+             len(off_spec), WORD_MIN, WORD_MAX))
+    for n, slug in off_spec:
+        print("    %5d  %s" % (n, slug))
 print("FAQ questions in schema across site: %d" % total_faqs)
 print("Unique titles: %d / %d" % (len(titles), len(pages)))
 print()
