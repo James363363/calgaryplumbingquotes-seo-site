@@ -324,9 +324,52 @@ Start directly with content. Wrap major sections in `<section>`.
   any Calgary toilet installation price as fact. The `Homeowner-plumbing-guide.pdf` brochure was
   opened 2026-12-21 and contains **nothing** on fixtures — do not cite it for toilet work.
 
+**Hydronic heating — boilers, in-floor and in-slab loops (all confirmed 2026-12-28)**
+- 🔑 **Calgary permits hydronic heating as PLUMBING, not as HVAC/mechanical.** The City's Advisory
+  Bulletin *Hydronic heating permits* (dated **20 June 2016**) names two routes: single construction
+  permits "that include the hydronic process" cover "basement and/or attached garage hydronic heating
+  systems only"; and "all other hydronic heating installations, alterations and additions require a
+  contractor's hydronic plumbing permit." Also verbatim: "Minor repairs to leaks in hydronic heating
+  systems or regular scheduled maintenance do not require permits"; "certified design documents are
+  required to be left on site"; it points installers to **"CSA B214-12 Installation Code for Hydronic
+  Heating Systems"**. **The advisory states Advisory Bulletins "have no legal status" and "cannot be
+  used as an official interpretation of the various bylaws, codes and regulations currently in
+  effect" — say so on the page**, the same treatment the secondary-suite backwater advisory gets.
+  Source: https://www.calgary.ca/PDA/pd/Documents/building/advisories/BR-advisory-%20hydronic-heating-permits.pdf
+- Hydronic heating systems bulletin, **effective 1 September 2010**, addressed to "ALL BUILDERS,
+  PLUMBERS, HYDRONIC INSTALLERS" (useful: the City itself puts plumbers in frame for this work) and
+  applying to systems designed "as the primary heat source in the building or as a secondary heat
+  source" — so a supplemental loop is **not** outside it. Verbatim: "All hydronic heating systems will
+  require approved drawings to be on-site at the time of inspection"; the permit holder "must request
+  an inspections before covering" (sic); "An Air Test will be required at the time of inspection on all
+  in-floor hydronic systems"; insulation "installed on the underside or back side of the tubing";
+  "Each radiant loop will be tagged to indicate the length and area serviced." Custom design must come
+  from a P.Eng licensed in Alberta, "A Certified Hydronics Designer, as certified by the Canadian
+  Hydronics Council", or a Residential Hydronics Design Technician certified through HRAI.
+  Source: https://www.calgary.ca/content/dam/www/pda/pd/documents/building/hydronic-heating-systems-bulletin.pdf
+- **Boilers are on the City's residential cross connection list.** The program page lists "Boiler for
+  in-slab or comfort heating" (including solar-tied) among cross connection examples in a home; the
+  residential brochure says contaminants "may also enter your drinking water through in-ground
+  irrigation systems, water conditioners and heating boilers" and that "Homeowners must ensure that no
+  uncontrolled cross connections exist on their property" (Water Utility Bylaw + National Plumbing
+  Code). The brochure names only the **HCVB** (hose connection vacuum breaker) as a residential device
+  and says nothing about boiler make-up lines, glycol or additives. **The annual-testing instruction is
+  still only in the business/building-owner section — do not extend it to a house boiler.**
+  Sources: https://www.calgary.ca/water/drinking-water/cross-connection.html (read 2026-12-28 as a
+  stored copy dated 2026-12-27)
+           https://www.calgary.ca/UEP/Water/Documents/Water-Documents/cross_connections_brochures_residential.pdf
+- **DO NOT STATE:** whether a Calgary **homeowner** may pull the hydronic plumbing permit for their own
+  in-slab loops (the City names it a *contractor's* permit and answers this nowhere — route to 311);
+  that a house boiler needs an annual backflow test or a testable device; any Calgary price for a
+  boiler or in-floor install; that Calgary hard water shortens boiler life (same bar as the flapper
+  claim — trade explanation only, no City or manufacturer source found).
+
 **City of Calgary — permits and fees**
 - Homeowner's plumbing permit: **$112 permit fee + $4.50 Safety Codes Council fee = $116.50**,
-  $0 processing fee. Fees increase annually on January 1. *(Re-confirmed unchanged 2026-12-07 —
+  $0 processing fee. Fees increase annually on January 1. *(Re-confirmed unchanged **2026-12-28** —
+  the page opened normally again and still shows $112 + 4% SCC ($4.50) = $116.50, with the 1 January
+  2027 increase now four days out. It also states verbatim: **"A homeowner is not permitted to take
+  out a mechanical (HVAC) permit on his or her house."** Earlier note follows.)* *(Re-confirmed unchanged 2026-12-07 —
   no increase has landed since 2026-01-01; next one due 2027-01-01, three weeks out, and the
   figure appears on at least five pages.)* The `trades-permits.html` page is titled
   **"Homeowner electrical and plumbing permits"** and opened normally on 2026-12-07 after
@@ -620,6 +663,7 @@ is a competitive advantage on this site, not a weakness.
 /backflow-testing-calgary/                     Backflow testing & cross connections (pub. 2026-12-14)
 /sewer-smell-house-calgary/                    Sewer smell in the house (pub. 2026-12-16)
 /toilet-replacement-calgary/                   Toilet replacement and the $150 rebate (pub. 2026-12-21)
+/boiler-in-floor-heating-calgary/              Boilers & in-floor heating: permits (pub. 2026-12-28)
 /about/                                        About / trust
 /contact/                                      Contact & free quote
 ```
