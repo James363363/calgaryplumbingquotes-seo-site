@@ -1,0 +1,34 @@
+{
+  "path": "/boiler-in-floor-heating-calgary/",
+  "priority": "0.8",
+  "crumb": "Boilers & in-floor heat",
+  "title": "Boiler and In-Floor Heating Calgary: Permits and Cost",
+  "og_title": "Boilers and in-floor heating in Calgary — which permit, and who can legally do it",
+  "description": "Which permit a Calgary boiler or in-floor heating job needs, who can legally do the work, and the cross connection the City says your boiler is.",
+  "h1": "What a boiler or in-floor heating job in Calgary actually involves",
+  "image": "hero-hotwater.jpg",
+  "image_alt": "A gas-fired boiler and hydronic manifold in the utility room of a Calgary home",
+  "sidebar_links": [["/homeowner-plumbing-permits-alberta/", "What you can legally plumb yourself"], ["/backflow-testing-calgary/", "Backflow testing & cross connections"], ["/gas-line-permit-calgary/", "Gas line permits"], ["/plumber-cost-calgary/", "What Calgary plumbers charge"]],
+  "faqs": [
+    {
+      "q": "We just bought a place with in-floor heat in the basement. Is that a plumbing thing or a furnace thing?",
+      "a": "<p>Plumbing, as far as the City of Calgary is concerned. Hydronic heating &mdash; a boiler, loops in a slab, a heated garage floor &mdash; gets permitted through the plumbing side, not the mechanical side. The City's own advisory on it talks about a &quot;contractor's hydronic plumbing permit,&quot; and the bulletin that sets out what the inspector wants is addressed to builders, plumbers and hydronic installers.</p><p>Practically, that means two trades can both be right about your system. The water side &mdash; the pipe, the loops, the fill connection &mdash; is plumbing work. If the boiler burns gas, the gas connection is gasfitting, which is a separate Alberta ticket. Worth asking who is coming for which part, rather than assuming one van covers both.</p>"
+    },
+    {
+      "q": "Do I need a permit just to swap out the boiler?",
+      "a": "<p>Almost certainly yes, and the test is whether the work is a repair or an alteration. The City's hydronic advisory says minor repairs to leaks and regular scheduled maintenance need no permit &mdash; so topping up, bleeding, a pump change and an annual service are outside it. Installations, alterations and additions are inside it.</p><p>A boiler replacement is not a repair in anyone's language, and if the venting or the gas line changes, that is a second permit question on top. Ask 311 with your actual scope in front of you before you accept a quote that is silent about permits. A permit on record is also one of the few things a buyer's home inspector can verify later, which is worth something when you sell.</p>"
+    },
+    {
+      "q": "Can I do the in-floor loops myself in my own basement renovation?",
+      "a": "<p>We cannot tell you yes, and we are not going to pretend otherwise. Two things are published and one is not. Published: a homeowner can pull a plumbing permit for their own home if they own it, live in it or intend to, and do the work themselves &mdash; and separately, a homeowner cannot take out a mechanical (HVAC) permit at all. Not published anywhere we could find: whether a homeowner can pull the hydronic plumbing permit the City names, given that the City calls it a contractor's permit.</p><p>So that one is a phone call to 311, and it is worth making before you buy a roll of tubing rather than after. Even if the answer is yes, the inspection timing is the part that bites &mdash; the loops have to be seen before they are covered, which on a slab means before the pour, not after the floor is in.</p>"
+    },
+    {
+      "q": "Someone told me my boiler needs a backflow test every year. Is that true?",
+      "a": "<p>For a house, the City does not say that. The City's Cross Connection Control Program does list a boiler for in-slab or comfort heating as a cross connection in a home, and its residential brochure names heating boilers alongside irrigation systems and water conditioners as a way contaminants can reach drinking water. What it asks of homeowners is that no cross connections on the property could contaminate the supply.</p><p>The yearly testing instruction is in the section written for businesses and building owners, not the homeowner section. The clear residential case for a test is an in-ground irrigation system at season turn-on. If someone is quoting you an annual test on a house boiler, ask them which City document says so &mdash; and ask 311 what, if anything, is already on record for your address.</p>"
+    },
+    {
+      "q": "What should a hydronic quote actually show before I sign it?",
+      "a": "<p>Four things, and none of them are hard to ask for. Which permit, by name, because a single construction permit and a contractor's hydronic plumbing permit are different and the City draws the line at the basement and attached garage. Who holds the gas ticket, meaning the person arriving rather than the company. When the inspection sits relative to the pour or the subfloor. And whether the radiant loops get tagged with their length and area, which the City's bulletin asks for and which almost nobody does.</p><p>On price, be sceptical of any figure you see online for this, including a range. There is no authoritative public source for Calgary trade rates &mdash; every number published is a company's self-report. The one figure that is published is the permit: $112 plus a $4.50 Safety Codes Council fee, and those fees go up on January 1.</p>"
+    }
+  ]
+}
