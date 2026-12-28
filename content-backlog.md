@@ -81,6 +81,97 @@ Take the top unpublished item. Respect the note attached to it.
    distinct** against all 38 live pages before building. The site had three pages about a rebate
    that does not exist and nothing about the one that does, and zero coverage of the fixture itself.
 
+10. ~~Boilers and in-floor heating Calgary~~ — **published 2026-12-28** as
+   `/boiler-in-floor-heating-calgary/`; see PUBLISHED. Added to this queue by the 2026-12-28 research
+   pass below, **intent verified distinct** against all 39 live pages before building. The word
+   "boiler" appeared once on the whole site, inside `/backflow-testing-calgary/`'s cross connection
+   list, and nothing covered hydronic heating as work.
+
+> ### ✅ RESEARCH PASS DONE 2026-12-28 — ITEM 10 BUILT — James, please confirm or revert
+>
+> **Sixth consecutive run to research and build in the same slot.** Same wall as the last five: the
+> repo's only commit since 2026-12-26 is the Saturday record, no human pick, no standing item. Same
+> procedure — inherited leads first, fresh keyword/SERP pass, intent check against all 39 live pages
+> before a word was written.
+>
+> #### The two inherited leads
+>
+> - **Hydro jetting Calgary → RETIRED, acting on the 2026-12-21 recommendation.** Its source condition
+>   failed three runs running and the 12-21 run advised retiring rather than testing a fourth time.
+>   Not re-tested, not built. **Treat it as closed unless a primary source turns up on its own.**
+> - **Sewer line locating Calgary → still held.** Google Search Console still not connected. **Fifth
+>   run to record this.** It gates three lanes and remains the highest-value non-content task here.
+>
+> #### The new candidate, and the intent check against all 39 live pages
+>
+> - **Boilers and in-floor heating Calgary → BUILT.** *Intent distinct, and the gap is total.* A grep
+>   across `content/` for `boiler` returned **one** file — `/backflow-testing-calgary/`, where it is a
+>   bullet in the City's cross connection list. `hydronic`, `in-floor` and `radiant` returned nothing
+>   on any page. The site covers every pipe in the house and says nothing about the one system that
+>   heats a Calgary basement slab. Adjacent pages were checked and own different things:
+>   `/basement-bathroom-plumbing-calgary/` owns the rough-in, `/gas-line-permit-calgary/` owns the gas
+>   side, `/homeowner-plumbing-permits-alberta/` owns the permit exemptions.
+> - **Why it is winnable.** Two SERPs were read. "In-floor heating Calgary" is almost entirely **US
+>   national cost guides** (HomeServe, BobVila, Fixr), a BC utility page and a cluster of spam Google
+>   Sites — there is no local, sourced page on it at all. "Boiler installation/repair Calgary" is
+>   contested by HVAC firms, and the two strongest were read in full: **The Gentlemen Pros** cites no
+>   primary source anywhere, names no permit type and mentions no cross connection; **Mr. Rooter** says
+>   permits are "generally required" and cites the Alberta Safety Codes Act with no section, document
+>   or link, mentions no cross connection, and conflates hot-water and steam boilers in one sentence.
+>   **Neither names the permit the City actually issues.**
+> - **The original contributions, all from City sources opened today.** (1) **The permit is a
+>   *plumbing* permit** — the City's hydronic advisory names a "contractor's hydronic plumbing permit",
+>   with single construction permits covering "basement and/or attached garage hydronic heating systems
+>   only", and no permit for minor leak repairs or scheduled maintenance. No competitor publishes this.
+>   (2) **The inspection has a deadline built into it** — the 2010 bulletin requires the system be
+>   inspected "before covering", an air test on all in-floor systems, insulation under the tubing, and
+>   every radiant loop tagged with length and area. That turns into a checklist a homeowner can hold a
+>   quote against. (3) **The boiler is on the City's cross connection list**, which no Calgary boiler
+>   page mentions — and the page states plainly that the annual-test instruction is in the *business*
+>   section, so it does **not** claim a house boiler needs a yearly test. (4) **The designer/trade
+>   distinction**: a Certified Hydronics Designer is not a trade ticket and a trade ticket is not a
+>   design certificate.
+> - **The one thing stated as unanswered rather than guessed:** whether a Calgary homeowner may pull
+>   the hydronic plumbing permit for their own in-slab loops. The City publishes that a homeowner
+>   cannot take out a mechanical (HVAC) permit and that the hydronic permit is a *contractor's*
+>   permit, and resolves the homeowner case nowhere. The page says so and routes to 311.
+> - **Scope note, because it is a fair objection.** `index.html` says the site does "not furnaces".
+>   A boiler is not a furnace, and the City's own bulletin is addressed to "all builders, plumbers,
+>   hydronic installers" — so the water side of hydronic heat sits inside this site's lane and the
+>   page says out loud that the appliance's gas connection is a separate ticket. **If you disagree,
+>   this is the page to revert.**
+> - **Three candidates considered and not pursued**, recorded so they are not re-proposed as fresh:
+>   **whole-home repiping** (the query is dominated by Poly-B intent and `polybreplacementcalgary.com`
+>   is an owned asset — the standing rule bars competing with it); **trenchless / pipe lining** (a
+>   whole section of `/sewer-line-repair-calgary/`, published 2026-09-21 — splitting it is the same
+>   cannibalisation the sewer-locating hold is about); **pressure regulating valve** (rejected
+>   2026-12-07, 12-14 and 12-21, still rejected, same DO-NOT-STATE psi bar).
+>
+> #### 🟢 Fetcher: every URL opened, and three City documents are new to the site
+>
+> Seven URLs, no `PROVENANCE_REQUIRED`, each after arriving in a `WebSearch` result first.
+> **`BR-advisory-hydronic-heating-permits.pdf`, `hydronic-heating-systems-bulletin.pdf` and
+> `cross_connections_brochures_residential.pdf` had never been cited here**; all three are now in
+> `BRIEF.md`. `trades-permits.html` opened again (third run running) and the **$116.50 permit fee is
+> re-confirmed unchanged on 2026-12-28, with the 1 January increase four days out**. The cross
+> connection program page came as a **stored copy dated 2026-12-27** and the page says so.
+>
+> #### ✅ Word count: the recurring note is closed — `verify.py` now counts
+>
+> The 12-21 note asked for a word counter in `verify.py` to end this argument. **Done this run**, as
+> an *informational* report rather than a warning or an error: it strips tags, decodes entities and
+> counts whitespace tokens on the `content/` fragment — the 12-14 method — exempting `index`, `about`
+> and `contact`, and prints every page outside the 1,200–2,000 spec, longest first. It can never
+> block a build. **What it immediately shows is uncomfortable and should be read: 29 of 37 pages are
+> over the ceiling**, from `/landlord-tenant-plumbing-alberta/` at 2,403 down. Today's page is
+> **1,999** and is the first Monday build in six to land inside spec by this counter. **The human
+> decision the 12-14 note asked for is now a data question rather than a measurement one: either the
+> ceiling moves, or there is a lot of trimming in the Saturday lane.** If you want the counter to
+> fail the build or raise warnings instead, it is a two-line change.
+
+> **⬆ SUPERSEDED 2026-12-28** by the research pass above. The block below is kept as the record of
+> the queue state it predicted.
+>
 > ### ✅ RESEARCH PASS DONE 2026-12-21 — ITEM 9 BUILT — James, please confirm or revert
 >
 > **Fifth consecutive run to research and build in the same slot.** The 2026-12-14 note predicted the
