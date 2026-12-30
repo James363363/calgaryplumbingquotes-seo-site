@@ -697,7 +697,6 @@ Take the top unpublished item. Respect the note attached to it.
 >
 > **If this was the wrong call, revert today's commits and say so here** — the note will hold.
 
-
 > ### ✅ W-C BUILT — PUBLISHED 2026-12-16 — THE BLOCKED ITEM UNBLOCKED, NOT REPLACED — James, please confirm or revert
 >
 > Published as `/sewer-smell-house-calgary/`; see PUBLISHED. **This run did not invent a topic and did not
