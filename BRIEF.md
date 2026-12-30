@@ -364,6 +364,57 @@ Start directly with content. Wrap major sections in `<section>`.
   boiler or in-floor install; that Calgary hard water shortens boiler life (same bar as the flapper
   claim — trade explanation only, no City or manufacturer source found).
 
+**Water appearance, taste and odour (all confirmed 2026-12-30)**
+- 🔑 **The flush duration is not the same across City pages, and this is the page's angle.** The
+  taste/odour/appearance page says run the bathtub tap on cold for **30 minutes** until clear, then
+  other cold taps five minutes. The **water main flushing page, the water outages page and the
+  door-hanger customer notice all say 10 minutes**, same five-minute follow-up. All four carry the
+  qualifier *until water clears*. **Do not resolve this by picking one** — say both, say the water is
+  the test rather than the clock, and route to 311.
+- Verbatim and citable from *Drinking water — Taste, odour and appearance*: a change in appearance
+  "does not mean it is unsafe to drink"; of rusty water, **"The discoloured water is safe to drink"**;
+  "Air bubbles in water may cause a milky or cloudy appearance" and "These bubbles pose no health
+  risk" (more common in winter, when the water is colder); geosmin is "a harmless, naturally
+  occurring compound", higher in Calgary's source water in **late summer and early fall**, water
+  "remains safe to drink and continues to meet all guidelines", detectable by some people "as low as
+  **5 parts per trillion**"; "We add chlorine to disinfect your water" and "You may notice an increase
+  in the taste and smell of chlorine" (levels may rise during events such as spring runoff);
+  "Running the cold water tap briefly will allow fresh water from the water main" through; and where
+  a musty smell is at one tap only, "the odour is related to something at or near the faucet."
+  Source: https://www.calgary.ca/water/drinking-water/water-taste-odour-appearance.html
+- Water main flushing: water is drained through fire hydrants and lifts "sediment and mineral
+  deposits from the pipes"; takes "anywhere from 20 minutes to several hours per pipe"; customers may
+  see "a small drop in water pressure or discolouration in cold water" which "will resolve once
+  flushing is complete". The customer notice (footer dated **April 2024**) adds: work begins "in late
+  April", hours "typically Monday to Saturday, from 7 a.m. to 7 p.m."; cold water "may appear murky";
+  clean aerators and screens in hot soapy water then disinfect **one part bleach to nine parts water
+  for ten minutes**; disinfect filters per the manufacturer; do not use hose-applied lawn or deck
+  products while flushing is underway; 311 if it does not clear.
+  Sources: https://www.calgary.ca/water/water-utility/unidirectional-flushing.html
+           https://www.calgary.ca/content/dam/www/uep/water/documents/water-documents/customer-notice-udf.pdf
+- Water outages and main breaks: text and email notifications via a **myID** account, sent **by
+  community**, with the outage address in the message; crews leave a door hanger "whenever possible";
+  restoration goal **under 48 hours** (about 24 for a simple repair, 72+ for a complicated one, with
+  frozen ground and weather among the causes of delay); same 10-minute bathtub flush instruction; call
+  311 for no water or water pooling on grass, road or sidewalk. The page restates that the City
+  maintains main → property line and that pipes, solder and fittings on private property are the
+  owner's.
+  Source: https://www.calgary.ca/water/water-utility/water-outages.html
+- **DO NOT STATE:** which flush duration is the operative one; how long discolouration lasts (no City
+  figure — every number online is unsourced); that discoloured water will stain laundry (**neither
+  City page mentions laundry at all** — it is the trade's reasoning and must be labelled as such);
+  any flow rate for a Calgary bathtub spout (none is published — tell the reader to time a four-litre
+  pail and show the cost per 100 L instead); that the City recommends filtration for discoloured
+  water (activated charcoal appears once, for geosmin taste only). Also note the outages page
+  mentions damage claims for property damage — **that was not opened or verified on 2026-12-30 and
+  must not be cited**, and it does not touch the standing DO-NOT-STATE on backup compensation.
+- ✅ **2027 water rates re-confirmed live 2026-12-30**, two days before they take effect: water
+  $1.9903/m³, wastewater $2.4292/m³, stormwater $17.99, fixed $13.83 and $23.45, typical bill
+  $133.71, and verbatim "In 2027 the wastewater usage is your water usage multiplied by 0.88."
+  Derived marginal rate **$4.1280/m³ = 41 cents per 100 L**; reconciliation 19 m³ + fixed + stormwater
+  = $133.70 against the City's $133.71.
+  Source: https://www.calgary.ca/water/water-utility/2027-water-rates-and-billing.html
+
 **City of Calgary — permits and fees**
 - Homeowner's plumbing permit: **$112 permit fee + $4.50 Safety Codes Council fee = $116.50**,
   $0 processing fee. Fees increase annually on January 1. *(Re-confirmed unchanged **2026-12-28** —
