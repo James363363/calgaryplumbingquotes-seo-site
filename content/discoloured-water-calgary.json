@@ -1,0 +1,43 @@
+{
+  "path": "/discoloured-water-calgary/",
+  "priority": "0.8",
+  "crumb": "Discoloured water",
+  "title": "Brown or Cloudy Water in Calgary: What It Means",
+  "og_title": "Brown, cloudy or musty tap water in Calgary \u2014 whose problem is it?",
+  "description": "What The City of Calgary says brown, cloudy and musty tap water each mean, the flush instruction, what it costs, and when it really is your plumbing.",
+  "h1": "Brown, cloudy or musty tap water in Calgary, and who to call about it",
+  "image": "hero-pressure.jpg",
+  "image_alt": "Water running from a kitchen tap in a Calgary home with a scaled aerator on the spout",
+  "sidebar_links": [
+    ["/home-pipe-materials-calgary/", "What your pipes are made of"],
+    ["/low-water-pressure-calgary/", "Low water pressure"],
+    ["/hot-water-tank-lifespan-calgary/", "How long tanks last here"],
+    ["/calgary-hard-water/", "Calgary hard water & softeners"]
+  ],
+  "faqs": [
+    {
+      "q": "The water came out brown this morning and it's fine now. Do I need to do anything?",
+      "a": "<p>Probably not. The usual cause is somebody working on the pipe upstream of you &mdash; a repair, a break, a hydrant being flushed &mdash; which knocks sediment off the inside of the main and sends it down the street. Once the disturbance stops the sediment settles again and the water clears on its own.</p><p>The one thing worth doing is pulling the aerator off whichever tap ran dirtiest and rinsing it, because that is where the grit ends up. The City actually asks you to clean aerators and screens in hot soapy water and then disinfect them in one part bleach to nine parts water for ten minutes. If it happens again a week later with no City work going on nearby, that changes the picture &mdash; then it is worth looking at your own supply piping.</p>"
+    },
+    {
+      "q": "Is brown water actually safe to drink, or is the City just saying that?",
+      "a": "<p>On rusty or yellow water from watermain work, The City of Calgary says it in those words: the discoloured water is safe to drink, and a change in appearance does not mean it is unsafe. What you are looking at is rust and mineral sediment that came off the pipe wall, not contamination.</p><p>That said, nobody enjoys drinking it, and if it is bad enough to see, running a cold tap until it clears costs you under a couple of dollars. Where it stops being an appearance question is if it does not clear at all, or if it comes back with no work going on nearby &mdash; at that point call 311 and let them tell you whether anything is happening on their side, because they can see it and you cannot.</p>"
+    },
+    {
+      "q": "How do I tell whether it's the City's pipe or mine?",
+      "a": "<p>Easiest test in the house: check the cold taps in two or three different rooms, then check a neighbour. If it is everywhere and your neighbour has it too, it is not your plumbing &mdash; the City owns the pipe from the main to your property line and that is where the problem is. If it is only your house, only one tap, or only the hot water, the water has been somewhere private since it left the main and the problem came from there.</p><p>Hot-only discolouration is the clearest one. Every flushing instruction The City publishes is about cold taps. If your cold runs clear and the hot is rusty, nothing on the City's side explains it &mdash; that is a hot water tank at the end of its service life, which is a different conversation with a different price attached.</p>"
+    },
+    {
+      "q": "Should I skip the laundry while the water is off-colour?",
+      "a": "<p>It is a reasonable precaution, but be clear about where that advice comes from. Every plumbing blog says not to wash while the water is discoloured. Neither of The City's pages on this mentions laundry at all. The reasoning &mdash; sediment can mark light fabrics &mdash; is the trade's, not a City instruction, and we are not going to present it as one.</p><p>Practically: a load of towels can wait an hour, and if you have just been told to run a tap until it clears, you are going to know when it has. If a wash is already running, wait for it to finish rather than stopping it mid-cycle with dirty water sitting in the drum.</p>"
+    },
+    {
+      "q": "Our water tastes like a pond every September. Is something wrong with the tank?",
+      "a": "<p>No, and it is not the tank, because you will taste it in the cold water too. The City names the cause: geosmin, which it calls a harmless, naturally occurring compound that runs higher in Calgary's source water in late summer and early fall. It is an earthy, musty taste and smell, and the water keeps meeting all guidelines the whole time.</p><p>It is also why one person in the house can be driven mad by it while everyone else shrugs &mdash; some people detect it at concentrations as low as 5 parts per trillion. The City's own suggestions are a jug chilled in the fridge with lemon slices in it, or an activated charcoal filter if you are sensitive. It generally fades as the fall goes on. Nothing in your plumbing needs touching for it.</p>"
+    },
+    {
+      "q": "Why does the cold water look like milk in winter but the hot is clear?",
+      "a": "<p>Air. The City's explanation is that air bubbles in the water cause the milky or cloudy look, that it is more common in winter when the water is colder, and that the bubbles pose no health risk. Fill a glass, set it on the counter, and watch it clear from the bottom up as the air comes out &mdash; that is the test, and it takes about a minute.</p><p>If it clears from the bottom up, it is air and you are done. If it stays cloudy, or there is grit at the bottom of the glass when you pour it out, that is sediment rather than air and worth a call to 311 to see whether anything is going on in your street.</p>"
+    }
+  ]
+}
