@@ -664,6 +664,7 @@ is a competitive advantage on this site, not a weakness.
 /sewer-smell-house-calgary/                    Sewer smell in the house (pub. 2026-12-16)
 /toilet-replacement-calgary/                   Toilet replacement and the $150 rebate (pub. 2026-12-21)
 /boiler-in-floor-heating-calgary/              Boilers & in-floor heating: permits (pub. 2026-12-28)
+/discoloured-water-calgary/                    Brown, cloudy or musty water (pub. 2026-12-30)
 /about/                                        About / trust
 /contact/                                      Contact & free quote
 ```

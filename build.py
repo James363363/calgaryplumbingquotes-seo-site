@@ -81,6 +81,7 @@ FOOTER = [
         ("/calgary-hard-water/", "Calgary hard water &amp; softeners"),
         ("/water-softener-installation-calgary/", "Water softener installation"),
         ("/low-water-pressure-calgary/", "Low water pressure"),
+        ("/discoloured-water-calgary/", "Brown or cloudy water"),
         ("/water-bill-leak-calgary/", "High water bill? Find the leak"),
         ("/leak-detection-calgary/", "Leak detection"),
         ("/water-service-line-replacement-calgary/", "Water service line replacement"),
